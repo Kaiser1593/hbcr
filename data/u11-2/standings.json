@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T07:22:29.768Z",
+  "updated": "2026-11-28T17:28:36.900Z",
   "phases": [
     {
       "phase": "delayages",
@@ -64,6 +64,26 @@
       "table": [
         {
           "rank": 1,
+          "team": "Lilas-Pre Handball",
+          "logo": "assets/clubs/2026-10-22-e8cd16e2-979b-49a4-a0d2-3efe3b512975.webp",
+          "points": 9,
+          "played": 3,
+          "won": 3,
+          "drawn": 0,
+          "lost": 0,
+          "for": 49,
+          "against": 24,
+          "diff": 25,
+          "form": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "rank": 2,
           "team": "Romainville",
           "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
           "points": 7,
@@ -78,25 +98,6 @@
             1,
             1,
             -1
-          ]
-        },
-        {
-          "rank": 2,
-          "team": "Lilas-Pre Handball",
-          "logo": "assets/clubs/2026-10-22-e8cd16e2-979b-49a4-a0d2-3efe3b512975.webp",
-          "points": 6,
-          "played": 2,
-          "won": 2,
-          "drawn": 0,
-          "lost": 0,
-          "for": 29,
-          "against": 16,
-          "diff": 13,
-          "form": [
-            -1,
-            -1,
-            1,
-            1
           ]
         },
         {
@@ -121,15 +122,16 @@
           "rank": 4,
           "team": "Villepinte Handball Club 1B",
           "logo": "assets/clubs/2026-07-16-daf470ab-c150-4c21-8135-e03ed9096337.webp",
-          "points": 2,
-          "played": 2,
+          "points": 3,
+          "played": 3,
           "won": 0,
           "drawn": 0,
-          "lost": 2,
-          "for": 19,
-          "against": 39,
-          "diff": -20,
+          "lost": 3,
+          "for": 27,
+          "against": 59,
+          "diff": -32,
           "form": [
+            -1,
             -1,
             -1,
             -1,

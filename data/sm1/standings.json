@@ -1,6 +1,6 @@
 {
   "competition": "+16M 1ère Division Territoriale",
-  "updated": "2026-11-28T07:21:22.082Z",
+  "updated": "2026-11-28T17:27:27.325Z",
   "table": [
     {
       "rank": 1,
@@ -24,6 +24,26 @@
     },
     {
       "rank": 2,
+      "team": "Saint-Denis Handball",
+      "logo": "assets/clubs/2022-09-03-b49f9e57-a8ed-4c0a-bf8a-6839e1efe310.webp",
+      "points": 20,
+      "played": 8,
+      "won": 6,
+      "drawn": 0,
+      "lost": 2,
+      "for": 253,
+      "against": 215,
+      "diff": 38,
+      "form": [
+        -1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "rank": 3,
       "team": "Club Municipal D'Aubervilliers 1B",
       "logo": "assets/clubs/2021-02-09-4b454dab-b1a7-4c8d-8733-0ef04878e2a9.webp",
       "points": 18,
@@ -43,26 +63,6 @@
       ]
     },
     {
-      "rank": 3,
-      "team": "Saint-Denis Handball",
-      "logo": "assets/clubs/2022-09-03-b49f9e57-a8ed-4c0a-bf8a-6839e1efe310.webp",
-      "points": 17,
-      "played": 7,
-      "won": 5,
-      "drawn": 0,
-      "lost": 2,
-      "for": 233,
-      "against": 215,
-      "diff": 18,
-      "form": [
-        1,
-        -1,
-        1,
-        1,
-        1
-      ]
-    },
-    {
       "rank": 4,
       "team": "Romainville",
       "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
@@ -76,10 +76,10 @@
       "diff": 14,
       "form": [
         -1,
-        -1,
         1,
         1,
-        1
+        1,
+        -1
       ]
     },
     {
@@ -96,9 +96,9 @@
       "diff": 13,
       "form": [
         1,
-        1,
         -1,
         1,
+        -1,
         -1
       ]
     },
@@ -135,11 +135,11 @@
       "against": 184,
       "diff": 23,
       "form": [
-        1,
         -1,
         0,
         -1,
-        1
+        1,
+        -1
       ]
     },
     {
@@ -175,11 +175,11 @@
       "against": 246,
       "diff": -36,
       "form": [
-        -1,
         1,
         -1,
         -1,
-        1
+        1,
+        -1
       ]
     },
     {
@@ -195,8 +195,8 @@
       "against": 247,
       "diff": -72,
       "form": [
-        -1,
         1,
+        -1,
         -1,
         -1,
         -1
@@ -207,13 +207,13 @@
       "team": "Villemomble Handball 1C",
       "logo": "assets/clubs/2023-08-30-af255a31-2107-41d0-b2f7-4718619043b5.webp",
       "points": 8,
-      "played": 7,
+      "played": 8,
       "won": 1,
       "drawn": 0,
-      "lost": 6,
+      "lost": 7,
       "for": 172,
-      "against": 244,
-      "diff": -72,
+      "against": 264,
+      "diff": -92,
       "form": [
         -1,
         -1,
