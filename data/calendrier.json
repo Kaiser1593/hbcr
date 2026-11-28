@@ -1,16 +1,6 @@
 {
-  "updated": "2026-11-28T17:28:36.903Z",
+  "updated": "2026-11-28T23:33:08.734Z",
   "matches": [
-    {
-      "collectif": "sm1",
-      "label": "SM1",
-      "date": "2026-11-28T18:00:00",
-      "competition": "+16M 1ère Division Territoriale",
-      "home": "Romainville",
-      "away": "Athletic Club de Bobigny",
-      "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
-      "awayLogo": "assets/clubs/2021-02-09-4e38ac58-98c0-4bdf-964e-055ec7435159.webp"
-    },
     {
       "collectif": "u18f",
       "label": "U18F",

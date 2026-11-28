@@ -1,6 +1,6 @@
 {
   "competition": "+16F 1ère Division Territoriale",
-  "updated": "2026-11-28T17:27:46.202Z",
+  "updated": "2026-11-28T23:32:21.775Z",
   "table": [
     {
       "rank": 1,
@@ -26,44 +26,64 @@
       "rank": 2,
       "team": "Ent Bondy / Blanc-Mesnil 1B",
       "logo": null,
-      "points": 18,
-      "played": 7,
-      "won": 5,
+      "points": 21,
+      "played": 8,
+      "won": 6,
       "drawn": 1,
       "lost": 1,
-      "for": 219,
-      "against": 132,
-      "diff": 87,
+      "for": 267,
+      "against": 147,
+      "diff": 120,
       "form": [
-        0,
         1,
         1,
         1,
-        -1
+        -1,
+        1
       ]
     },
     {
       "rank": 3,
       "team": "Noisy-Le-Grand Handball 1D",
       "logo": "assets/clubs/2021-02-09-e7634555-ed5c-4d28-871e-3b3deaa64928.webp",
-      "points": 14,
-      "played": 7,
-      "won": 3,
+      "points": 17,
+      "played": 8,
+      "won": 4,
       "drawn": 1,
       "lost": 3,
-      "for": 181,
-      "against": 157,
-      "diff": 24,
+      "for": 202,
+      "against": 176,
+      "diff": 26,
       "form": [
-        0,
         1,
         1,
+        -1,
+        -1,
+        1
+      ]
+    },
+    {
+      "rank": 4,
+      "team": "Lilas-Pre Handball",
+      "logo": "assets/clubs/2026-10-22-e8cd16e2-979b-49a4-a0d2-3efe3b512975.webp",
+      "points": 14,
+      "played": 8,
+      "won": 3,
+      "drawn": 0,
+      "lost": 5,
+      "for": 155,
+      "against": 192,
+      "diff": -37,
+      "form": [
+        -1,
+        1,
+        -1,
         -1,
         -1
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "team": "Villepinte Handball Club",
       "logo": "assets/clubs/2026-07-16-daf470ab-c150-4c21-8135-e03ed9096337.webp",
       "points": 13,
@@ -83,47 +103,7 @@
       ]
     },
     {
-      "rank": 5,
-      "team": "Lilas-Pre Handball",
-      "logo": "assets/clubs/2026-10-22-e8cd16e2-979b-49a4-a0d2-3efe3b512975.webp",
-      "points": 13,
-      "played": 7,
-      "won": 3,
-      "drawn": 0,
-      "lost": 4,
-      "for": 136,
-      "against": 171,
-      "diff": -35,
-      "form": [
-        1,
-        -1,
-        1,
-        -1,
-        -1
-      ]
-    },
-    {
       "rank": 6,
-      "team": "Romainville",
-      "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
-      "points": 13,
-      "played": 7,
-      "won": 3,
-      "drawn": 0,
-      "lost": 4,
-      "for": 164,
-      "against": 187,
-      "diff": -23,
-      "form": [
-        1,
-        -1,
-        -1,
-        -1,
-        1
-      ]
-    },
-    {
-      "rank": 7,
       "team": "Usma Saint-Ouen",
       "logo": "assets/clubs/2015-07-11-08c6ec99-bd15-4e7c-a838-00ade1772bef.webp",
       "points": 13,
@@ -143,17 +123,37 @@
       ]
     },
     {
+      "rank": 7,
+      "team": "Romainville",
+      "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "points": 13,
+      "played": 7,
+      "won": 3,
+      "drawn": 0,
+      "lost": 4,
+      "for": 164,
+      "against": 187,
+      "diff": -23,
+      "form": [
+        1,
+        -1,
+        -1,
+        -1,
+        1
+      ]
+    },
+    {
       "rank": 8,
       "team": "Pantin/Noisy-Le-Sec +16F",
       "logo": null,
-      "points": 7,
-      "played": 7,
+      "points": 8,
+      "played": 8,
       "won": 0,
       "drawn": 0,
-      "lost": 7,
-      "for": 144,
-      "against": 249,
-      "diff": -105,
+      "lost": 8,
+      "for": 159,
+      "against": 297,
+      "diff": -138,
       "form": [
         -1,
         -1,

@@ -1,6 +1,6 @@
 {
   "competition": "U18 filles · Phase de poules",
-  "updated": "2026-11-28T17:28:00.753Z",
+  "updated": "2026-11-28T23:32:34.905Z",
   "table": [
     {
       "rank": 1,
@@ -46,24 +46,44 @@
       "rank": 3,
       "team": "Villemomble Handball",
       "logo": "assets/clubs/2023-08-30-af255a31-2107-41d0-b2f7-4718619043b5.webp",
-      "points": 8,
-      "played": 4,
+      "points": 9,
+      "played": 5,
       "won": 2,
       "drawn": 0,
-      "lost": 2,
-      "for": 150,
-      "against": 117,
-      "diff": 33,
+      "lost": 3,
+      "for": 181,
+      "against": 151,
+      "diff": 30,
       "form": [
+        1,
+        1,
         -1,
         1,
-        1,
+        -1
+      ]
+    },
+    {
+      "rank": 4,
+      "team": "Montreuil Handball",
+      "logo": "assets/clubs/2021-11-26-c0c6a59c-1cfb-4f76-92a8-60b8d7089d81.webp",
+      "points": 8,
+      "played": 5,
+      "won": 1,
+      "drawn": 1,
+      "lost": 3,
+      "for": 122,
+      "against": 181,
+      "diff": -59,
+      "form": [
+        0,
+        -1,
+        -1,
         -1,
         1
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "team": "Athletic Club de Bobigny",
       "logo": "assets/clubs/2021-02-09-4e38ac58-98c0-4bdf-964e-055ec7435159.webp",
       "points": 6,
@@ -79,25 +99,6 @@
         -1,
         -1,
         1,
-        -1
-      ]
-    },
-    {
-      "rank": 5,
-      "team": "Montreuil Handball",
-      "logo": "assets/clubs/2021-11-26-c0c6a59c-1cfb-4f76-92a8-60b8d7089d81.webp",
-      "points": 5,
-      "played": 4,
-      "won": 0,
-      "drawn": 1,
-      "lost": 3,
-      "for": 88,
-      "against": 150,
-      "diff": -62,
-      "form": [
-        0,
-        -1,
-        -1,
         -1
       ]
     },
