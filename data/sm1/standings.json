@@ -1,6 +1,6 @@
 {
   "competition": "+16M 1ère Division Territoriale",
-  "updated": "2026-11-28T23:32:02.847Z",
+  "updated": "2026-11-29T06:53:39.073Z",
   "table": [
     {
       "rank": 1,
@@ -19,7 +19,7 @@
         1,
         1,
         1,
-        1
+        -1
       ]
     },
     {
@@ -56,10 +56,10 @@
       "diff": 63,
       "form": [
         1,
-        1,
         0,
         -1,
-        1
+        1,
+        -1
       ]
     },
     {
@@ -84,6 +84,26 @@
     },
     {
       "rank": 5,
+      "team": "Association Sportive de Bondy 1B",
+      "logo": "assets/clubs/2026-10-22-02b8929f-f694-4e62-b397-f0628feb70ec.webp",
+      "points": 17,
+      "played": 8,
+      "won": 4,
+      "drawn": 1,
+      "lost": 3,
+      "for": 255,
+      "against": 219,
+      "diff": 36,
+      "form": [
+        -1,
+        0,
+        -1,
+        1,
+        1
+      ]
+    },
+    {
+      "rank": 6,
       "team": "Athletic Club de Bobigny",
       "logo": "assets/clubs/2021-02-09-4e38ac58-98c0-4bdf-964e-055ec7435159.webp",
       "points": 16,
@@ -103,7 +123,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "team": "Aulnay Handball 1B",
       "logo": "assets/clubs/2025-09-03-aeb9cabb-95a0-457e-92f4-92c63c5f4fab.webp",
       "points": 16,
@@ -123,7 +143,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "team": "Lilas-Pre Handball",
       "logo": "assets/clubs/2026-10-22-e8cd16e2-979b-49a4-a0d2-3efe3b512975.webp",
       "points": 15,
@@ -135,30 +155,10 @@
       "against": 198,
       "diff": 13,
       "form": [
+        1,
+        1,
+        1,
         -1,
-        1,
-        1,
-        1,
-        -1
-      ]
-    },
-    {
-      "rank": 8,
-      "team": "Association Sportive de Bondy 1B",
-      "logo": "assets/clubs/2026-10-22-02b8929f-f694-4e62-b397-f0628feb70ec.webp",
-      "points": 14,
-      "played": 7,
-      "won": 3,
-      "drawn": 1,
-      "lost": 3,
-      "for": 207,
-      "against": 184,
-      "diff": 23,
-      "form": [
-        -1,
-        0,
-        -1,
-        1,
         -1
       ]
     },
@@ -175,10 +175,10 @@
       "against": 194,
       "diff": -6,
       "form": [
+        1,
+        1,
+        1,
         -1,
-        1,
-        1,
-        1,
         -1
       ]
     },
@@ -186,14 +186,14 @@
       "rank": 10,
       "team": "Stade Olympique Rosny-Sous-Bois 1B",
       "logo": "assets/clubs/2016-07-06-57c02f9c-720c-4a1d-b5f2-4167fadc9298.webp",
-      "points": 9,
-      "played": 7,
+      "points": 10,
+      "played": 8,
       "won": 1,
       "drawn": 0,
-      "lost": 6,
-      "for": 175,
-      "against": 247,
-      "diff": -72,
+      "lost": 7,
+      "for": 210,
+      "against": 295,
+      "diff": -85,
       "form": [
         1,
         -1,
