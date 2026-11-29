@@ -1,6 +1,6 @@
 {
   "club": "Romainville",
-  "updated": "2026-11-29T17:36:43.679Z",
+  "updated": "2026-11-29T23:54:50.149Z",
   "source": "ffhandball.fr",
   "matches": [
     {
@@ -110,7 +110,10 @@
       "away": "Villepinte Handball Club",
       "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
       "awayLogo": "assets/clubs/2026-07-16-daf470ab-c150-4c21-8135-e03ed9096337.webp",
-      "score": null
+      "score": [
+        26,
+        28
+      ]
     },
     {
       "id": "2685035",
