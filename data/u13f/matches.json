@@ -1,13 +1,11 @@
 {
   "club": "Romainville",
-  "updated": "2026-11-30T16:38:53.344Z",
+  "updated": "2026-11-30T22:16:39.596Z",
   "source": "ffhandball.fr",
   "matches": [
     {
       "id": "2798413",
-      "date": "2026-12-06T23:00:00",
-      "tbc": true,
-      "weekendStart": "2026-12-05",
+      "date": "2026-12-05T13:30:00",
       "journee": 1,
       "competition": "U13 filles · Championnat Division 4",
       "home": "Romainville",

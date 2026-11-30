@@ -1,6 +1,6 @@
 {
   "club": "Romainville",
-  "updated": "2026-11-30T16:39:06.866Z",
+  "updated": "2026-11-30T22:17:01.452Z",
   "source": "ffhandball.fr",
   "matches": [
     {
@@ -16,9 +16,7 @@
     },
     {
       "id": "2796339",
-      "date": "2026-12-13T23:00:00",
-      "tbc": true,
-      "weekendStart": "2026-12-12",
+      "date": "2026-12-13T10:00:00",
       "journee": 2,
       "competition": "U18 garçons · Championnat Division 1",
       "home": "Romainville",

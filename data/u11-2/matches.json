@@ -1,6 +1,6 @@
 {
   "club": "Romainville",
-  "updated": "2026-11-30T16:39:26.530Z",
+  "updated": "2026-11-30T22:17:34.099Z",
   "source": "ffhandball.fr",
   "matches": [
     {
@@ -16,9 +16,7 @@
     },
     {
       "id": "2799073",
-      "date": "2026-12-13T23:00:00",
-      "tbc": true,
-      "weekendStart": "2026-12-12",
+      "date": "2026-12-12T15:30:00",
       "journee": 2,
       "competition": "U11 mixte 2 · Championnat Division 4",
       "home": "Romainville",

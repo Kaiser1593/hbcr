@@ -1,13 +1,11 @@
 {
   "club": "Romainville",
-  "updated": "2026-11-30T16:38:59.574Z",
+  "updated": "2026-11-30T22:16:49.935Z",
   "source": "ffhandball.fr",
   "matches": [
     {
       "id": "2798612",
-      "date": "2026-12-06T23:00:00",
-      "tbc": true,
-      "weekendStart": "2026-12-05",
+      "date": "2026-12-05T16:30:00",
       "journee": 1,
       "competition": "U13 garçons 2 · Championnat Division 4",
       "home": "Romainville",

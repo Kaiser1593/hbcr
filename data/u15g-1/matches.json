@@ -1,6 +1,6 @@
 {
   "club": "Romainville",
-  "updated": "2026-11-30T16:39:17.216Z",
+  "updated": "2026-11-30T22:17:18.270Z",
   "source": "ffhandball.fr",
   "matches": [
     {
@@ -16,9 +16,7 @@
     },
     {
       "id": "2798789",
-      "date": "2026-12-13T23:00:00",
-      "tbc": true,
-      "weekendStart": "2026-12-12",
+      "date": "2026-12-12T17:00:00",
       "journee": 2,
       "competition": "U15 garçons 1 · Championnat Division 2",
       "home": "Romainville",
