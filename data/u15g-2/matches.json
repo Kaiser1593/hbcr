@@ -1,37 +1,33 @@
 {
   "club": "Romainville",
-  "updated": "2026-11-30T16:28:01.087Z",
+  "updated": "2026-11-30T16:32:36.122Z",
   "source": "ffhandball.fr",
   "matches": [
     {
-      "id": "2751873",
-      "date": "2026-11-14T15:45:00",
-      "journee": 2,
-      "competition": "U15 garçons 2 · Brassages",
-      "phase": "brassages",
-      "home": "Lilas-Pre Handball",
-      "away": "Romainville",
-      "homeLogo": "assets/clubs/2026-10-22-e8cd16e2-979b-49a4-a0d2-3efe3b512975.webp",
-      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
-      "score": [
-        25,
-        29
-      ]
+      "id": "2798839",
+      "date": "2026-12-06T23:00:00",
+      "tbc": true,
+      "weekendStart": "2026-12-05",
+      "journee": 1,
+      "competition": "U15 garçons 2 · Championnat Division 3",
+      "home": "Romainville",
+      "away": "Lilas-Pre Handball",
+      "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "awayLogo": "assets/clubs/2026-10-22-e8cd16e2-979b-49a4-a0d2-3efe3b512975.webp",
+      "score": null
     },
     {
-      "id": "2751875",
-      "date": "2026-11-21T14:00:00",
-      "journee": 3,
-      "competition": "U15 garçons 2 · Brassages",
-      "phase": "brassages",
-      "home": "Romainville",
-      "away": "Tremblay-En-France Handball 1B",
-      "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
-      "awayLogo": "assets/clubs/2021-07-26-3f4be8be-e1f1-4361-aa5d-998a32526326.webp",
-      "score": [
-        17,
-        50
-      ]
+      "id": "2798843",
+      "date": "2026-12-13T23:00:00",
+      "tbc": true,
+      "weekendStart": "2026-12-12",
+      "journee": 2,
+      "competition": "U15 garçons 2 · Championnat Division 3",
+      "home": "Etoile Sportive de Sevran",
+      "away": "Romainville",
+      "homeLogo": "assets/clubs/2015-07-24-1caf2a4f-6469-49b1-9f86-67d1346776bf.webp",
+      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "score": null
     }
   ]
 }

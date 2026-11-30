@@ -53,18 +53,8 @@
   },
   {
     "id": "u18g",
-    "phase": "delayages",
-    "competition": "U18 garçons · Délayages",
-    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18m-32950/poule-195668/",
-    "club": "ROMAINVILL",
-    "classement": true,
-    "label": "U18G"
-  },
-  {
-    "id": "u18g",
-    "phase": "brassages",
-    "competition": "U18 garçons · Brassages",
-    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18m-32950/poule-199183/",
+    "competition": "U18 garçons · Championnat Division 1",
+    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18m-32950/poule-200327/",
     "club": "ROMAINVILL",
     "classement": true,
     "label": "U18G"
@@ -87,27 +77,16 @@
   },
   {
     "id": "u15g-1",
-    "phase": "delayages",
-    "competition": "U15 garçons 1 · Délayages",
-    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u15m-32952/poule-196674/",
-    "club": "ROMAINVILL",
-    "classement": true,
-    "label": "U15G 1"
-  },
-  {
-    "id": "u15g-1",
-    "phase": "brassages",
-    "competition": "U15 garçons 1 · Brassages",
-    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u15m-32952/poule-199201/",
+    "competition": "U15 garçons 1 · Championnat Division 2",
+    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u15m-32952/poule-202298/",
     "club": "ROMAINVILL",
     "classement": true,
     "label": "U15G 1"
   },
   {
     "id": "u15g-2",
-    "phase": "brassages",
-    "competition": "U15 garçons 2 · Brassages",
-    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u15m-32952/poule-199203/",
+    "competition": "U15 garçons 2 · Championnat Division 3",
+    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u15m-32952/poule-202375/",
     "club": "ROMAINVILL",
     "classement": true,
     "label": "U15G 2"
