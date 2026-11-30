@@ -1,6 +1,6 @@
 {
   "club": "Romainville",
-  "updated": "2026-11-27T16:16:06.362Z",
+  "updated": "2026-11-30T07:39:29.647Z",
   "source": "ffhandball.fr",
   "matches": [
     {
@@ -110,7 +110,10 @@
       "away": "Athletic Club de Bobigny",
       "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
       "awayLogo": "assets/clubs/2021-02-09-4e38ac58-98c0-4bdf-964e-055ec7435159.webp",
-      "score": null
+      "score": [
+        32,
+        29
+      ]
     },
     {
       "id": "2637972",
