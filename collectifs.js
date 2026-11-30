@@ -41,7 +41,9 @@ const isUs = n => /romainvill/i.test(n);
 const fmtShort = d => d.toLocaleDateString('fr-FR', { day: '2-digit', month: 'short' });
 const fmtTime = d => d.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' }).replace(':', 'h');
 const mini = (n, u) => isUs(n) ? '<img class="mini-logo" src="assets/logo.png" alt="">' : u ? '<img class="mini-logo" src="' + esc(u) + '" alt="" loading="lazy">' : '';
-const row = (m, right, cls) => '<li><span class="date">' + esc(fmtShort(m.d)) + '</span><span class="vsname">' + mini(m.home, m.homeLogo) + esc(m.home) +
+// date affichée : le jour du match, ou le week-end (« 05-06 déc. ») tant que le jour n'est pas fixé
+const dateLabel = m => (m.tbc && m.weekendStart ? m.weekendStart.slice(8, 10) + '-' + fmtShort(m.d) : fmtShort(m.d));
+const row = (m, right, cls) => '<li><span class="date">' + esc(dateLabel(m)) + '</span><span class="vsname">' + mini(m.home, m.homeLogo) + esc(m.home) +
   ' <em>vs</em> ' + mini(m.away, m.awayLogo) + esc(m.away) + '</span><span class="score ' + cls + '">' + right + '</span></li>';
 const dataPath = (id, file) => 'data/' + id + '/' + file;
 const forfeitTag = m => (m.forfait ? ' <small>(forfait)</small>' : '');
@@ -62,7 +64,7 @@ document.querySelectorAll('[data-feed]').forEach(async box => {
     const phaseTag = m => (m.phase && PHASES[m.phase] ? ' <small class="phase-tag">' + PHASES[m.phase] + '</small>' : '');
     const played = all.filter(m => m.score).reverse().slice(0, 3);
     playedUl.innerHTML = played.map(m => row(m, m.score[0] + ' – ' + m.score[1] + forfeitTag(m), cls(m)).replace('</span><span class="score', phaseTag(m) + '</span><span class="score')).join('') || '<li>Aucun résultat.</li>';
-    box.querySelector('[data-role=next]').innerHTML = next.map(m => row(m, fmtTime(m.d), 'next')).join('') || '<li>Calendrier à venir.</li>';
+    box.querySelector('[data-role=next]').innerHTML = next.map(m => row(m, m.tbc ? 'À fixer' : fmtTime(m.d), 'next')).join('') || '<li>Calendrier à venir.</li>';
   } catch (e) { console.warn('Matchs indisponibles', box.dataset.feed, e); }
 });
 
@@ -89,7 +91,7 @@ document.querySelectorAll('[data-standings]').forEach(async box => {
       box.insertAdjacentHTML('beforeend', list.map(p => '<h5 class="phase-title">' + (PHASES[p.phase] || p.competition) + '</h5>' + standingsTable(standingsRows(p.table))).join(''));
     } else {
       if (comp) comp.textContent = d.competition ? '· ' + d.competition : '';
-      body.innerHTML = standingsRows(d.table);
+      body.innerHTML = standingsRows(d.table) || '<tr><td colspan="8" class="left">Le classement sera publié après la première journée.</td></tr>';
     }
   } catch (e) {
     console.warn('Classement indisponible', box.dataset.standings, e);

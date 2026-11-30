@@ -859,3 +859,5 @@ body.sidepanel-open{overflow:hidden}
 .news-grid .card--poster{color:inherit}
 @media (min-width:1001px){.news-grid > .card--poster{grid-column:span 2;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}}
 @media (max-width:820px){.article__inner--result{grid-template-columns:1fr}.card__result img{max-height:none}.card__result .card__result-logos img{height:70px}}
+
+.cal__day li .cal__when{white-space:nowrap}

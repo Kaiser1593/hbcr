@@ -105,10 +105,13 @@ async function syncGroup(id, group) {
       if (!list) throw new Error(`Aucune rencontre trouvée à ${base}journee-${n}/ (le site a-t-il changé ?)`);
       for (const r of list) {
         if (!new RegExp(src.club, 'i').test(`${r.equipe1Libelle} ${r.equipe2Libelle}`)) continue;
-        if (!r.date) continue; // match pas encore programmé
+        if (!r.date && !info) continue; // ni date ni journée connue
+        // Jour et heure pas encore fixés : on garde le week-end de la journée (« tbc » = à confirmer)
+        const tbc = !r.date;
         found.set(r.ext_rencontreId, {
           id: r.ext_rencontreId,
-          date: r.date.slice(0, 19),
+          date: tbc ? `${info.date_fin}T23:00:00` : r.date.slice(0, 19),
+          ...(tbc ? { tbc: true, weekendStart: info.date_debut } : {}),
           journee: Number(r.journeeNumero),
           competition: src.competition,
           ...(src.phase ? { phase: src.phase } : {}),
@@ -138,7 +141,7 @@ async function syncGroup(id, group) {
       const base = main.url.replace(/\/?$/, '/');
       const page = await getPage(`${base}classements/`);
       const rows = extractArray(page, 'classements');
-      if (!rows?.length) throw new Error('classement introuvable (le site a-t-il changé ?)');
+      if (!rows) throw new Error('classement introuvable (le site a-t-il changé ?)'); // tableau vide = pas encore publié
       const table = [];
       for (const r of rows) {
         table.push({
@@ -174,11 +177,13 @@ for (const s of sources) {
 }
 let failed = false;
 for (const [id, group] of groups) {
+  if (process.env.ONLY && id !== process.env.ONLY) continue;
   try { await syncGroup(id, group); }
   catch (err) { failed = true; console.error(`[${id}] ERREUR :`, err.message); } // un collectif en échec ne bloque pas les autres
 }
 // ---- Calendrier des prochaines rencontres de tous les collectifs : data/calendrier.json ----
-try {
+// (non régénéré quand ONLY limite la synchro à un collectif)
+if (!process.env.ONLY) try {
   const labels = new Map(sources.map(x => [x.id || 'sm1', x.label || (x.id || 'sm1').toUpperCase()]));
   const upcoming = [];
   for (const [id, label] of labels) {
@@ -187,7 +192,7 @@ try {
       for (const x of m) {
         if (x.score) continue;
         if (new Date(x.date).getTime() < Date.now() - 3 * 36e5) continue; // déjà passé
-        upcoming.push({ collectif: id, label, date: x.date, competition: x.competition, home: x.home, away: x.away, homeLogo: x.homeLogo ?? null, awayLogo: x.awayLogo ?? null });
+        upcoming.push({ collectif: id, label, date: x.date, ...(x.tbc ? { tbc: true, weekendStart: x.weekendStart } : {}), competition: x.competition, home: x.home, away: x.away, homeLogo: x.homeLogo ?? null, awayLogo: x.awayLogo ?? null });
       }
     } catch { /* collectif sans données : ignoré */ }
   }

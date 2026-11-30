@@ -79,18 +79,8 @@
   },
   {
     "id": "u15f",
-    "phase": "delayages",
-    "competition": "U15 filles · Délayages",
-    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u15f-32951/poule-196664/",
-    "club": "ROMAINVILL",
-    "classement": true,
-    "label": "U15F"
-  },
-  {
-    "id": "u15f",
-    "phase": "brassages",
-    "competition": "U15 filles · Brassages",
-    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u15f-32951/poule-199193/",
+    "competition": "U15 filles · Championnat Division 3",
+    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u15f-32951/poule-202299/",
     "club": "ROMAINVILL",
     "classement": true,
     "label": "U15F"

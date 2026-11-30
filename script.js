@@ -116,9 +116,10 @@ async function loadCalendar() {
     if (!items.length) { grid.innerHTML = head + '<p class="cal__none">Pas de rencontre programmée. Le calendrier se met à jour automatiquement chaque lundi matin.</p></div>'; return; }
     // regroupement par jour
     const days = new Map();
-    items.forEach(m => { const k = m.d.getFullYear() + '-' + m.d.getMonth() + '-' + m.d.getDate(); if (!days.has(k)) days.set(k, []); days.get(k).push(m); });
-    const dayBlocks = [...days.values()].map(ms => '<div class="cal__day"><h5>' + DAY_NAMES[ms[0].d.getDay()] + ' <span>' + dayNum(ms[0].d) + ' ' + MONTHS[ms[0].d.getMonth()] + '</span></h5><ul>' +
-      ms.map(m => '<li class="' + (isUs(m.home) ? 'is-home' : '') + '"><span class="cal__when">' + esc(fmtTime(m.d)) + '</span><span class="cal__team">' + esc(m.label) + '</span>' +
+    items.forEach(m => { const k = (m.tbc ? 'tbc-' : '') + m.d.getFullYear() + '-' + m.d.getMonth() + '-' + m.d.getDate(); if (!days.has(k)) days.set(k, []); days.get(k).push(m); });
+    const dayTitle = m => m.tbc ? 'Ce week-end <span>jour à confirmer</span>' : DAY_NAMES[m.d.getDay()] + ' <span>' + dayNum(m.d) + ' ' + MONTHS[m.d.getMonth()] + '</span>';
+    const dayBlocks = [...days.values()].map(ms => '<div class="cal__day"><h5>' + dayTitle(ms[0]) + '</h5><ul>' +
+      ms.map(m => '<li class="' + (isUs(m.home) ? 'is-home' : '') + '"><span class="cal__when">' + (m.tbc ? 'À fixer' : esc(fmtTime(m.d))) + '</span><span class="cal__team">' + esc(m.label) + '</span>' +
         '<span class="cal__vs">' + mini(m.home, m.homeLogo) + esc(m.home) + ' <em>vs</em> ' + mini(m.away, m.awayLogo) + esc(m.away) + '</span>' +
         '<span class="cal__where">' + (isUs(m.home) ? 'Domicile' : 'Extérieur') + '</span></li>').join('') + '</ul></div>').join('');
     grid.innerHTML = head + '<div class="cal__days">' + dayBlocks + '</div></div>';
