@@ -26,22 +26,20 @@
     "label": "U13F"
   },
   {
-    "id": "u13g",
-    "phase": "delayages",
-    "competition": "U13 garçons · Délayages",
-    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13m-32954/poule-194901/",
+    "id": "u13g-1",
+    "competition": "U13 garçons 1 · Championnat Division 1",
+    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13m-32954/poule-200351/",
     "club": "ROMAINVILL",
     "classement": true,
-    "label": "U13G"
+    "label": "U13G 1"
   },
   {
-    "id": "u13g",
-    "phase": "brassages",
-    "competition": "U13 garçons · Brassages",
-    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13m-32954/poule-199260/",
+    "id": "u13g-2",
+    "competition": "U13 garçons 2 · Championnat Division 4",
+    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13m-32954/poule-200354/",
     "club": "ROMAINVILL",
     "classement": true,
-    "label": "U13G"
+    "label": "U13G 2"
   },
   {
     "id": "sf1",
