@@ -1,6 +1,26 @@
 {
-  "updated": "2026-11-30T07:40:27.544Z",
+  "updated": "2026-11-30T16:28:11.649Z",
   "matches": [
+    {
+      "collectif": "u11-1",
+      "label": "U11 1",
+      "date": "2026-12-05T13:00:00",
+      "competition": "U11 mixte 1 · Championnat Division 1",
+      "home": "Villemomble Handball",
+      "away": "Romainville",
+      "homeLogo": "assets/clubs/2023-08-30-af255a31-2107-41d0-b2f7-4718619043b5.webp",
+      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
+    },
+    {
+      "collectif": "u11-2",
+      "label": "U11 2",
+      "date": "2026-12-05T15:30:00",
+      "competition": "U11 mixte 2 · Championnat Division 4",
+      "home": "Neuilly-Plaisance Sports 1B",
+      "away": "Romainville",
+      "homeLogo": "assets/clubs/2023-01-01-ad883536-9e8a-491f-86ba-8b1cd6cc52cc.webp",
+      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
+    },
     {
       "collectif": "sf1",
       "label": "SF1",
@@ -32,6 +52,18 @@
       "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
     },
     {
+      "collectif": "u15f",
+      "label": "U15F",
+      "date": "2026-12-06T23:00:00",
+      "tbc": true,
+      "weekendStart": "2026-12-05",
+      "competition": "U15 filles · Championnat Division 3",
+      "home": "Romainville",
+      "away": "Villepinte Handball Club 1B",
+      "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "awayLogo": "assets/clubs/2026-07-16-daf470ab-c150-4c21-8135-e03ed9096337.webp"
+    },
+    {
       "collectif": "sm1",
       "label": "SM1",
       "date": "2026-12-13T12:00:00",
@@ -60,6 +92,42 @@
       "away": "Usma Saint-Ouen",
       "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
       "awayLogo": "assets/clubs/2015-07-11-08c6ec99-bd15-4e7c-a838-00ade1772bef.webp"
+    },
+    {
+      "collectif": "u11-1",
+      "label": "U11 1",
+      "date": "2026-12-13T23:00:00",
+      "tbc": true,
+      "weekendStart": "2026-12-12",
+      "competition": "U11 mixte 1 · Championnat Division 1",
+      "home": "Romainville",
+      "away": "Montreuil Handball",
+      "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "awayLogo": "assets/clubs/2021-11-26-c0c6a59c-1cfb-4f76-92a8-60b8d7089d81.webp"
+    },
+    {
+      "collectif": "u11-2",
+      "label": "U11 2",
+      "date": "2026-12-13T23:00:00",
+      "tbc": true,
+      "weekendStart": "2026-12-12",
+      "competition": "U11 mixte 2 · Championnat Division 4",
+      "home": "Romainville",
+      "away": "Athletic Club de Bobigny",
+      "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "awayLogo": "assets/clubs/2021-02-09-4e38ac58-98c0-4bdf-964e-055ec7435159.webp"
+    },
+    {
+      "collectif": "u15f",
+      "label": "U15F",
+      "date": "2026-12-13T23:00:00",
+      "tbc": true,
+      "weekendStart": "2026-12-12",
+      "competition": "U15 filles · Championnat Division 3",
+      "home": "Handball Club du Bourget",
+      "away": "Romainville",
+      "homeLogo": "assets/clubs/2026-10-22-37fbeca7-6a69-4e0d-b00b-6b21469a1f1d.webp",
+      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
     }
   ]
 }

@@ -114,36 +114,16 @@
   },
   {
     "id": "u11-1",
-    "phase": "delayages",
-    "competition": "U11 mixte 1 · Délayages",
-    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u11-mixtes-32957/poule-194738/",
-    "club": "ROMAINVILL",
-    "classement": true,
-    "label": "U11 1"
-  },
-  {
-    "id": "u11-1",
-    "phase": "brassages",
-    "competition": "U11 mixte 1 · Brassages",
-    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u11-mixtes-32957/poule-199226/",
+    "competition": "U11 mixte 1 · Championnat Division 1",
+    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u11-mixtes-32957/poule-200356/",
     "club": "ROMAINVILL",
     "classement": true,
     "label": "U11 1"
   },
   {
     "id": "u11-2",
-    "phase": "delayages",
-    "competition": "U11 mixte 2 · Délayages",
-    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u11-mixtes-32957/poule-194739/",
-    "club": "ROMAINVILL",
-    "classement": true,
-    "label": "U11 2"
-  },
-  {
-    "id": "u11-2",
-    "phase": "brassages",
-    "competition": "U11 mixte 2 · Brassages",
-    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u11-mixtes-32957/poule-199230/",
+    "competition": "U11 mixte 2 · Championnat Division 4",
+    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u11-mixtes-32957/poule-200359/",
     "club": "ROMAINVILL",
     "classement": true,
     "label": "U11 2"
