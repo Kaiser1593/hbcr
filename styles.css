@@ -703,7 +703,7 @@ body.sidepanel-open{overflow:hidden}
 .partners-row .partner-logo{background:#fff;border:1px solid rgba(255,255,255,.2);padding:6px;transition:transform .2s,box-shadow .2s}
 .partners-row .partner-logo:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(0,0,0,.4);border-color:var(--gold)}
 .partner-logo img{height:100%;width:auto;max-width:100%;object-fit:contain}
-.partners-row{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.partners-row{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
 .partners-row .partner-logo{height:96px;overflow:hidden}
 .partner-logo img{height:auto;width:auto;max-height:84px;max-width:100%}
 .partners-row .partner-logo{height:120px;padding:6px}
