@@ -27,7 +27,7 @@
   const wrap = document.createElement('div');
   wrap.innerHTML = `
     <button class="side-tab" id="sideTab" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="sidePanel">
-      <span class="side-tab__icon" aria-hidden="true"><i></i><i></i><i></i></span><span class="side-tab__txt">Menu</span>
+      <img class="side-tab__logo" src="${esc((header.querySelector('.brand img')?.getAttribute('src') || 'assets/logo.png').replace('logo.png', 'logo-bouton.png'))}" alt="" width="128" height="128"><span class="side-tab__icon" aria-hidden="true"><i></i><i></i><i></i></span><span class="side-tab__txt">Menu</span>
     </button>
     <div class="sidepanel__overlay" id="sideOverlay" hidden></div>
     <aside class="sidepanel" id="sidePanel" aria-label="Menu" aria-hidden="true">
