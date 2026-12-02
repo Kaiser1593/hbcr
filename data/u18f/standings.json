@@ -1,6 +1,6 @@
 {
   "competition": "U18 filles · Phase de poules",
-  "updated": "2026-11-30T22:17:09.389Z",
+  "updated": "2026-12-02T01:25:22.092Z",
   "table": [
     {
       "rank": 1,
@@ -44,21 +44,21 @@
     },
     {
       "rank": 3,
-      "team": "Villemomble Handball",
-      "logo": "assets/clubs/2023-08-30-af255a31-2107-41d0-b2f7-4718619043b5.webp",
+      "team": "Athletic Club de Bobigny",
+      "logo": "assets/clubs/2021-02-09-4e38ac58-98c0-4bdf-964e-055ec7435159.webp",
       "points": 9,
       "played": 5,
       "won": 2,
       "drawn": 0,
       "lost": 3,
-      "for": 181,
-      "against": 151,
-      "diff": 30,
+      "for": 119,
+      "against": 128,
+      "diff": -9,
       "form": [
         1,
         1,
-        -1,
         1,
+        -1,
         -1
       ]
     },
@@ -104,21 +104,21 @@
     },
     {
       "rank": 6,
-      "team": "Athletic Club de Bobigny",
-      "logo": "assets/clubs/2021-02-09-4e38ac58-98c0-4bdf-964e-055ec7435159.webp",
-      "points": 7,
+      "team": "Villemomble Handball",
+      "logo": "assets/clubs/2023-08-30-af255a31-2107-41d0-b2f7-4718619043b5.webp",
+      "points": 6,
       "played": 5,
       "won": 1,
       "drawn": 0,
       "lost": 4,
-      "for": 120,
-      "against": 170,
-      "diff": -50,
+      "for": 139,
+      "against": 150,
+      "diff": -11,
       "form": [
         -1,
         -1,
-        1,
         -1,
+        1,
         -1
       ]
     }
