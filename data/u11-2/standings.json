@@ -1,6 +1,6 @@
 {
   "competition": "U11 mixte 2 · Championnat Division 4",
-  "updated": "2026-12-02T01:25:46.988Z",
+  "updated": "2026-12-03T06:25:30.522Z",
   "table": [
     {
       "rank": 1,
@@ -46,8 +46,8 @@
     },
     {
       "rank": 4,
-      "team": "Tremblay-En-France Handball 1B",
-      "logo": "assets/clubs/2021-07-26-3f4be8be-e1f1-4361-aa5d-998a32526326.webp",
+      "team": "Romainville",
+      "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
       "points": 0,
       "played": 0,
       "won": 0,
@@ -74,8 +74,8 @@
     },
     {
       "rank": 6,
-      "team": "Romainville",
-      "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "team": "Tremblay-En-France Handball 1B",
+      "logo": "assets/clubs/2021-07-26-3f4be8be-e1f1-4361-aa5d-998a32526326.webp",
       "points": 0,
       "played": 0,
       "won": 0,
@@ -90,6 +90,20 @@
       "rank": 7,
       "team": "Neuilly-Plaisance Sports 1B",
       "logo": "assets/clubs/2023-01-01-ad883536-9e8a-491f-86ba-8b1cd6cc52cc.webp",
+      "points": 0,
+      "played": 0,
+      "won": 0,
+      "drawn": 0,
+      "lost": 0,
+      "for": 0,
+      "against": 0,
+      "diff": 0,
+      "form": []
+    },
+    {
+      "rank": 8,
+      "team": "Section Rainceenne de Handball",
+      "logo": "assets/clubs/2021-02-09-e9c65205-48d9-4ee4-b542-292d90019f66.webp",
       "points": 0,
       "played": 0,
       "won": 0,

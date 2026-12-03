@@ -1,6 +1,6 @@
 {
   "competition": "U11 mixte 1 · Championnat Division 1",
-  "updated": "2026-12-02T01:25:42.635Z",
+  "updated": "2026-12-03T06:25:24.768Z",
   "table": [
     {
       "rank": 1,
@@ -60,8 +60,8 @@
     },
     {
       "rank": 5,
-      "team": "Tremblay-En-France Handball",
-      "logo": "assets/clubs/2021-07-26-3f4be8be-e1f1-4361-aa5d-998a32526326.webp",
+      "team": "Romainville",
+      "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
       "points": 0,
       "played": 0,
       "won": 0,
@@ -74,8 +74,8 @@
     },
     {
       "rank": 6,
-      "team": "Romainville",
-      "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "team": "Tremblay-En-France Handball",
+      "logo": "assets/clubs/2021-07-26-3f4be8be-e1f1-4361-aa5d-998a32526326.webp",
       "points": 0,
       "played": 0,
       "won": 0,
