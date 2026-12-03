@@ -890,3 +890,7 @@ body.sidepanel-open{overflow:hidden}
 .side-tab__icon{position:absolute;right:-4px;bottom:-4px;width:26px;height:26px;border-radius:50%;background:var(--gold);align-items:center;justify-content:center;gap:3px;box-shadow:0 2px 8px rgba(0,0,0,.45)}
 .side-tab__icon i{width:12px;height:2px}
 @media (max-width:820px){.side-tab{width:56px;height:56px}.side-tab__icon{width:23px;height:23px}.side-tab__icon i{width:10px}}
+
+/* Actualités : une carte seule sur sa dernière ligne (3 cartes) prend toute la largeur, comme une carte unique */
+.news-grid > .card--poster:last-child:nth-child(odd):not(:only-child){grid-column:1/-1;grid-template-columns:minmax(0,340px) minmax(0,1fr);width:min(900px,100%);margin-inline:auto}
+@media (max-width:820px){.news-grid > .card--poster:last-child:nth-child(odd):not(:only-child){grid-template-columns:1fr}}

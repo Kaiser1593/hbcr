@@ -1,0 +1,18 @@
+{
+  "articles": {
+    "2637965": {
+      "id": "2637965",
+      "date": "2026-11-28T18:00:00",
+      "file": "actu-match-2026-11-28-bobigny.html",
+      "tag": "Victoire",
+      "tag_gold": true,
+      "title": "Victoire contre Bobigny",
+      "lead": "Les Romainvillois s'imposent 32 à 29 face à Athletic Club de Bobigny, lors de la 8e journée de championnat.",
+      "us": 32,
+      "them": 29,
+      "journee": 8,
+      "opp": "Athletic Club de Bobigny",
+      "opp_logo": "assets/clubs/2021-02-09-4e38ac58-98c0-4bdf-964e-055ec7435159.webp"
+    }
+  }
+}

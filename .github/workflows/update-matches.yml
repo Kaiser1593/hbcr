@@ -18,15 +18,44 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      # Passages fréquents du week-end : on ne cherche que s'il manque encore un résultat (toutes équipes) ou la
+      # feuille de match des SM1. Dès que tout est trouvé, le robot ne fait plus de requêtes jusqu'au prochain match.
+      # Les autres passages (matin du lundi, mardi à vendredi, lancement manuel) rafraîchissent toujours tout.
+      - name: Reste-t-il quelque chose à chercher ?
+        id: gate
+        env:
+          PYTHONUTF8: '1'
+        run: |
+          if [ "${{ github.event.schedule }}" = "0 */3 * * 6,0,1" ]; then
+            python scripts/needs-run.py
+          else
+            echo "work=true" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-node@v4
+        if: steps.gate.outputs.work == 'true'
         with:
           node-version: 22
-      - run: node scripts/update-matches.mjs
+      - name: Résultats, classements et calendrier
+        if: steps.gate.outputs.work == 'true'
+        run: node scripts/update-matches.mjs
+      # Article des SM1 : dès que la feuille de match d'un match terminé est disponible (voir scripts/generate-match-article.py).
+      # Une erreur ici ne doit pas empêcher la mise à jour des matchs : on continue quoi qu'il arrive.
+      - name: Article du dernier match des SM1
+        if: steps.gate.outputs.work == 'true'
+        continue-on-error: true
+        env:
+          PYTHONUTF8: '1'
+        run: |
+          pip install --quiet pypdf
+          python scripts/generate-match-article.py
       - name: Commit si changement
         run: |
           git config user.name "hbcr-bot"
           git config user.email "hbcr-bot@users.noreply.github.com"
-          git add data assets/clubs
+          git add data assets/clubs "évènements" index.html
           git diff --cached --quiet && exit 0
           git commit -m "Mise à jour des matchs"
           git push
