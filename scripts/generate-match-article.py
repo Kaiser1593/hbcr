@@ -493,6 +493,27 @@ def update_home(state):
             f.write(new)
 
 
+def update_actus_page(state):
+    """Page « Toutes les actualités » : tous les articles de match, du plus récent au plus ancien."""
+    page = ROOT / 'actualites.html'
+    if not page.exists():
+        return
+    with open(page, encoding='utf-8', newline='') as f:
+        s = f.read()
+    a, b = '<!-- AUTO-MATCH-LIST-START -->', '<!-- AUTO-MATCH-LIST-END -->'
+    if a not in s or b not in s:
+        print('  ! repères AUTO-MATCH-LIST absents de actualites.html')
+        return
+    nl = '\r\n' if '\r\n' in s else '\n'
+    arts = sorted(state['articles'].values(), key=lambda e: e['date'], reverse=True)
+    inner = [a] + ['          ' + card_html(e).replace('\n', nl) for e in arts] + ['          ' + b]
+    block = nl.join(inner)
+    new = re.sub(re.escape(a) + r'.*?' + re.escape(b), lambda m: block, s, flags=re.S)
+    if new != s:
+        with open(page, 'w', encoding='utf-8', newline='') as f:
+            f.write(new)
+
+
 # ---------------------------------------------------------------- programme principal
 def main():
     sources = json.loads((ROOT / 'scripts' / 'sources.json').read_text(encoding='utf-8'))
@@ -609,6 +630,7 @@ def main():
         STATE.parent.mkdir(parents=True, exist_ok=True)
         STATE.write_text(json.dumps(state, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
         update_home(state)
+        update_actus_page(state)
 
 
 if __name__ == '__main__':
