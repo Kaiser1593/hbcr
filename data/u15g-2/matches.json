@@ -1,6 +1,6 @@
 {
   "club": "Romainville",
-  "updated": "2026-12-03T06:25:17.763Z",
+  "updated": "2026-12-04T14:25:51.931Z",
   "source": "ffhandball.fr",
   "matches": [
     {
@@ -16,9 +16,7 @@
     },
     {
       "id": "2798843",
-      "date": "2026-12-13T23:00:00",
-      "tbc": true,
-      "weekendStart": "2026-12-12",
+      "date": "2026-12-13T09:00:00",
       "journee": 2,
       "competition": "U15 garçons 2 · Championnat Division 3",
       "home": "Etoile Sportive de Sevran",

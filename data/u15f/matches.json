@@ -1,11 +1,11 @@
 {
   "club": "Romainville",
-  "updated": "2026-12-03T06:25:06.874Z",
+  "updated": "2026-12-04T14:25:41.558Z",
   "source": "ffhandball.fr",
   "matches": [
     {
       "id": "2798190",
-      "date": "2026-12-06T14:00:00",
+      "date": "2026-12-06T10:00:00",
       "journee": 1,
       "competition": "U15 filles · Championnat Division 3",
       "home": "Romainville",
@@ -16,9 +16,7 @@
     },
     {
       "id": "2798195",
-      "date": "2026-12-13T23:00:00",
-      "tbc": true,
-      "weekendStart": "2026-12-12",
+      "date": "2026-12-12T14:00:00",
       "journee": 2,
       "competition": "U15 filles · Championnat Division 3",
       "home": "Handball Club du Bourget",

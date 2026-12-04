@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T06:25:30.525Z",
+  "updated": "2026-12-04T14:26:05.076Z",
   "matches": [
     {
       "collectif": "u11-1",
@@ -62,6 +62,16 @@
       "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
     },
     {
+      "collectif": "u15f",
+      "label": "U15F",
+      "date": "2026-12-06T10:00:00",
+      "competition": "U15 filles · Championnat Division 3",
+      "home": "Romainville",
+      "away": "Villepinte Handball Club 1B",
+      "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "awayLogo": "assets/clubs/2026-07-16-daf470ab-c150-4c21-8135-e03ed9096337.webp"
+    },
+    {
       "collectif": "u15g-2",
       "label": "U15G 2",
       "date": "2026-12-06T12:00:00",
@@ -90,16 +100,6 @@
       "away": "Romainville",
       "homeLogo": "assets/clubs/2023-08-30-af255a31-2107-41d0-b2f7-4718619043b5.webp",
       "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
-    },
-    {
-      "collectif": "u15f",
-      "label": "U15F",
-      "date": "2026-12-06T14:00:00",
-      "competition": "U15 filles · Championnat Division 3",
-      "home": "Romainville",
-      "away": "Villepinte Handball Club 1B",
-      "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
-      "awayLogo": "assets/clubs/2026-07-16-daf470ab-c150-4c21-8135-e03ed9096337.webp"
     },
     {
       "collectif": "u18g",
@@ -142,6 +142,16 @@
       "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
     },
     {
+      "collectif": "u15f",
+      "label": "U15F",
+      "date": "2026-12-12T14:00:00",
+      "competition": "U15 filles · Championnat Division 3",
+      "home": "Handball Club du Bourget",
+      "away": "Romainville",
+      "homeLogo": "assets/clubs/2026-10-22-37fbeca7-6a69-4e0d-b00b-6b21469a1f1d.webp",
+      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
+    },
+    {
       "collectif": "u11-2",
       "label": "U11 2",
       "date": "2026-12-12T15:30:00",
@@ -170,6 +180,16 @@
       "away": "Usm Audonienne Saint-Ouen",
       "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
       "awayLogo": "assets/clubs/2015-07-11-08c6ec99-bd15-4e7c-a838-00ade1772bef.webp"
+    },
+    {
+      "collectif": "u15g-2",
+      "label": "U15G 2",
+      "date": "2026-12-13T09:00:00",
+      "competition": "U15 garçons 2 · Championnat Division 3",
+      "home": "Etoile Sportive de Sevran",
+      "away": "Romainville",
+      "homeLogo": "assets/clubs/2015-07-24-1caf2a4f-6469-49b1-9f86-67d1346776bf.webp",
+      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
     },
     {
       "collectif": "u18g",
@@ -221,30 +241,6 @@
       "home": "Handball Club de Clichy-Sous-Bois",
       "away": "Romainville",
       "homeLogo": "assets/clubs/2026-09-23-dff7bbe1-6c4b-49dd-8500-fd63c7220ce0.webp",
-      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
-    },
-    {
-      "collectif": "u15f",
-      "label": "U15F",
-      "date": "2026-12-13T23:00:00",
-      "tbc": true,
-      "weekendStart": "2026-12-12",
-      "competition": "U15 filles · Championnat Division 3",
-      "home": "Handball Club du Bourget",
-      "away": "Romainville",
-      "homeLogo": "assets/clubs/2026-10-22-37fbeca7-6a69-4e0d-b00b-6b21469a1f1d.webp",
-      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
-    },
-    {
-      "collectif": "u15g-2",
-      "label": "U15G 2",
-      "date": "2026-12-13T23:00:00",
-      "tbc": true,
-      "weekendStart": "2026-12-12",
-      "competition": "U15 garçons 2 · Championnat Division 3",
-      "home": "Etoile Sportive de Sevran",
-      "away": "Romainville",
-      "homeLogo": "assets/clubs/2015-07-24-1caf2a4f-6469-49b1-9f86-67d1346776bf.webp",
       "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
     }
   ]
