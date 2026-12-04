@@ -894,3 +894,7 @@ body.sidepanel-open{overflow:hidden}
 /* Actualités : une carte seule sur sa dernière ligne (3 cartes) prend toute la largeur, comme une carte unique */
 .news-grid > .card--poster:last-child:nth-child(odd):not(:only-child){grid-column:1/-1;grid-template-columns:minmax(0,340px) minmax(0,1fr);width:min(900px,100%);margin-inline:auto}
 @media (max-width:820px){.news-grid > .card--poster:last-child:nth-child(odd):not(:only-child){grid-template-columns:1fr}}
+
+/* Photos des joueurs : plein cadre, tête en haut, sans le logo en filigrane par-dessus */
+.coach__photo img{object-position:50% 12%}
+.coach__photo:has(img)::after{display:none}
