@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-05T17:53:00.374Z",
+  "updated": "2026-12-05T23:58:06.034Z",
   "matches": [
-    {
-      "collectif": "sf1",
-      "label": "SF1",
-      "date": "2026-12-05T20:30:00",
-      "competition": "+16F 1ère Division Territoriale",
-      "home": "Noisy-Le-Grand Handball 1D",
-      "away": "Romainville",
-      "homeLogo": "assets/clubs/2021-02-09-e7634555-ed5c-4d28-871e-3b3deaa64928.webp",
-      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
-    },
     {
       "collectif": "u15f",
       "label": "U15F",

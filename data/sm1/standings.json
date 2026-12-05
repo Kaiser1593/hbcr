@@ -1,19 +1,19 @@
 {
   "competition": "+16M 1ère Division Territoriale",
-  "updated": "2026-12-05T17:51:53.813Z",
+  "updated": "2026-12-05T23:57:06.801Z",
   "table": [
     {
       "rank": 1,
       "team": "Noisy-Le-Grand Handball 1B",
       "logo": "assets/clubs/2021-02-09-e7634555-ed5c-4d28-871e-3b3deaa64928.webp",
-      "points": 24,
-      "played": 8,
-      "won": 8,
+      "points": 27,
+      "played": 9,
+      "won": 9,
       "drawn": 0,
       "lost": 0,
-      "for": 312,
-      "against": 200,
-      "diff": 112,
+      "for": 353,
+      "against": 233,
+      "diff": 120,
       "form": [
         1,
         1,
@@ -24,6 +24,26 @@
     },
     {
       "rank": 2,
+      "team": "Club Municipal D'Aubervilliers 1B",
+      "logo": "assets/clubs/2021-02-09-4b454dab-b1a7-4c8d-8733-0ef04878e2a9.webp",
+      "points": 22,
+      "played": 9,
+      "won": 6,
+      "drawn": 1,
+      "lost": 2,
+      "for": 279,
+      "against": 221,
+      "diff": 58,
+      "form": [
+        0,
+        -1,
+        1,
+        -1,
+        1
+      ]
+    },
+    {
+      "rank": 3,
       "team": "Saint-Denis Handball",
       "logo": "assets/clubs/2022-09-03-b49f9e57-a8ed-4c0a-bf8a-6839e1efe310.webp",
       "points": 20,
@@ -35,35 +55,55 @@
       "against": 215,
       "diff": 38,
       "form": [
-        -1,
         1,
         1,
         1,
-        1
-      ]
-    },
-    {
-      "rank": 3,
-      "team": "Club Municipal D'Aubervilliers 1B",
-      "logo": "assets/clubs/2021-02-09-4b454dab-b1a7-4c8d-8733-0ef04878e2a9.webp",
-      "points": 19,
-      "played": 8,
-      "won": 5,
-      "drawn": 1,
-      "lost": 2,
-      "for": 249,
-      "against": 197,
-      "diff": 52,
-      "form": [
-        1,
-        0,
-        -1,
         1,
         -1
       ]
     },
     {
       "rank": 4,
+      "team": "Lilas-Pre Handball",
+      "logo": "assets/clubs/2026-10-22-e8cd16e2-979b-49a4-a0d2-3efe3b512975.webp",
+      "points": 19,
+      "played": 9,
+      "won": 5,
+      "drawn": 0,
+      "lost": 4,
+      "for": 273,
+      "against": 257,
+      "diff": 16,
+      "form": [
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ]
+    },
+    {
+      "rank": 5,
+      "team": "Montfermeil Handball 1B",
+      "logo": "assets/clubs/2021-02-09-39ea79f7-51ca-4b91-b2fb-249ba3c4e1a5.webp",
+      "points": 18,
+      "played": 9,
+      "won": 5,
+      "drawn": 0,
+      "lost": 4,
+      "for": 239,
+      "against": 243,
+      "diff": -4,
+      "form": [
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ]
+    },
+    {
+      "rank": 6,
       "team": "Romainville",
       "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
       "points": 18,
@@ -83,47 +123,47 @@
       ]
     },
     {
-      "rank": 5,
-      "team": "Lilas-Pre Handball",
-      "logo": "assets/clubs/2026-10-22-e8cd16e2-979b-49a4-a0d2-3efe3b512975.webp",
-      "points": 18,
-      "played": 8,
-      "won": 5,
-      "drawn": 0,
-      "lost": 3,
-      "for": 240,
-      "against": 216,
-      "diff": 24,
-      "form": [
-        1,
-        1,
-        1,
-        -1,
-        1
-      ]
-    },
-    {
-      "rank": 6,
+      "rank": 7,
       "team": "Association Sportive de Bondy 1B",
       "logo": "assets/clubs/2026-10-22-02b8929f-f694-4e62-b397-f0628feb70ec.webp",
-      "points": 17,
-      "played": 8,
+      "points": 18,
+      "played": 9,
       "won": 4,
       "drawn": 1,
-      "lost": 3,
-      "for": 255,
-      "against": 219,
-      "diff": 36,
+      "lost": 4,
+      "for": 275,
+      "against": 252,
+      "diff": 23,
       "form": [
-        -1,
         0,
         -1,
         1,
-        1
+        1,
+        -1
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
+      "team": "Aulnay Handball 1B",
+      "logo": "assets/clubs/2025-09-03-aeb9cabb-95a0-457e-92f4-92c63c5f4fab.webp",
+      "points": 17,
+      "played": 9,
+      "won": 4,
+      "drawn": 0,
+      "lost": 5,
+      "for": 258,
+      "against": 299,
+      "diff": -41,
+      "form": [
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ]
+    },
+    {
+      "rank": 9,
       "team": "Athletic Club de Bobigny",
       "logo": "assets/clubs/2021-02-09-4e38ac58-98c0-4bdf-964e-055ec7435159.webp",
       "points": 16,
@@ -135,49 +175,9 @@
       "against": 240,
       "diff": 10,
       "form": [
-        1,
         -1,
         1,
         -1,
-        -1
-      ]
-    },
-    {
-      "rank": 8,
-      "team": "Aulnay Handball 1B",
-      "logo": "assets/clubs/2025-09-03-aeb9cabb-95a0-457e-92f4-92c63c5f4fab.webp",
-      "points": 16,
-      "played": 8,
-      "won": 4,
-      "drawn": 0,
-      "lost": 4,
-      "for": 234,
-      "against": 269,
-      "diff": -35,
-      "form": [
-        1,
-        -1,
-        -1,
-        1,
-        1
-      ]
-    },
-    {
-      "rank": 9,
-      "team": "Montfermeil Handball 1B",
-      "logo": "assets/clubs/2021-02-09-39ea79f7-51ca-4b91-b2fb-249ba3c4e1a5.webp",
-      "points": 15,
-      "played": 8,
-      "won": 4,
-      "drawn": 0,
-      "lost": 4,
-      "for": 206,
-      "against": 223,
-      "diff": -17,
-      "form": [
-        1,
-        1,
-        1,
         -1,
         -1
       ]
@@ -195,7 +195,7 @@
       "against": 295,
       "diff": -85,
       "form": [
-        1,
+        -1,
         -1,
         -1,
         -1,

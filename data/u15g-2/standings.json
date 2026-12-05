@@ -1,5 +1,94 @@
 {
   "competition": "U15 garçons 2 · Championnat Division 3",
-  "updated": "2026-12-05T17:52:48.698Z",
-  "table": []
+  "updated": "2026-12-05T23:57:55.829Z",
+  "table": [
+    {
+      "rank": 1,
+      "team": "Noisy-Le-Grand Handball",
+      "logo": "assets/clubs/2021-02-09-e7634555-ed5c-4d28-871e-3b3deaa64928.webp",
+      "points": 3,
+      "played": 1,
+      "won": 1,
+      "drawn": 0,
+      "lost": 0,
+      "for": 31,
+      "against": 15,
+      "diff": 16,
+      "form": [
+        1
+      ]
+    },
+    {
+      "rank": 2,
+      "team": "Entente Pantin/Noisy-Le-Sec (u15m)",
+      "logo": null,
+      "points": 1,
+      "played": 1,
+      "won": 0,
+      "drawn": 0,
+      "lost": 1,
+      "for": 15,
+      "against": 31,
+      "diff": -16,
+      "form": [
+        -1
+      ]
+    },
+    {
+      "rank": 3,
+      "team": "Romainville",
+      "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "points": 0,
+      "played": 0,
+      "won": 0,
+      "drawn": 0,
+      "lost": 0,
+      "for": 0,
+      "against": 0,
+      "diff": 0,
+      "form": []
+    },
+    {
+      "rank": 4,
+      "team": "Montreuil Handball 1B",
+      "logo": "assets/clubs/2021-11-26-c0c6a59c-1cfb-4f76-92a8-60b8d7089d81.webp",
+      "points": 0,
+      "played": 0,
+      "won": 0,
+      "drawn": 0,
+      "lost": 0,
+      "for": 0,
+      "against": 0,
+      "diff": 0,
+      "form": []
+    },
+    {
+      "rank": 5,
+      "team": "Lilas-Pre Handball",
+      "logo": "assets/clubs/2026-10-22-e8cd16e2-979b-49a4-a0d2-3efe3b512975.webp",
+      "points": 0,
+      "played": 0,
+      "won": 0,
+      "drawn": 0,
+      "lost": 0,
+      "for": 0,
+      "against": 0,
+      "diff": 0,
+      "form": []
+    },
+    {
+      "rank": 6,
+      "team": "Etoile Sportive de Sevran",
+      "logo": "assets/clubs/2015-07-24-1caf2a4f-6469-49b1-9f86-67d1346776bf.webp",
+      "points": 0,
+      "played": 0,
+      "won": 0,
+      "drawn": 0,
+      "lost": 0,
+      "for": 0,
+      "against": 0,
+      "diff": 0,
+      "form": []
+    }
+  ]
 }
