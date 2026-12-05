@@ -1,6 +1,6 @@
 {
   "club": "Romainville",
-  "updated": "2026-12-04T14:25:17.900Z",
+  "updated": "2026-12-05T17:52:10.148Z",
   "source": "ffhandball.fr",
   "matches": [
     {
@@ -12,7 +12,10 @@
       "away": "Lilas-Pre Handball",
       "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
       "awayLogo": "assets/clubs/2026-10-22-e8cd16e2-979b-49a4-a0d2-3efe3b512975.webp",
-      "score": null
+      "score": [
+        11,
+        19
+      ]
     },
     {
       "id": "2798617",

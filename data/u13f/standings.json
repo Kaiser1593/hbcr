@@ -1,9 +1,41 @@
 {
   "competition": "U13 filles · Championnat Division 4",
-  "updated": "2026-12-04T14:25:08.460Z",
+  "updated": "2026-12-05T17:51:59.432Z",
   "table": [
     {
       "rank": 1,
+      "team": "Romainville",
+      "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "points": 3,
+      "played": 1,
+      "won": 1,
+      "drawn": 0,
+      "lost": 0,
+      "for": 22,
+      "against": 4,
+      "diff": 18,
+      "form": [
+        1
+      ]
+    },
+    {
+      "rank": 2,
+      "team": "Lilas-Pre Handball",
+      "logo": "assets/clubs/2026-10-22-e8cd16e2-979b-49a4-a0d2-3efe3b512975.webp",
+      "points": 1,
+      "played": 1,
+      "won": 0,
+      "drawn": 0,
+      "lost": 1,
+      "for": 4,
+      "against": 22,
+      "diff": -18,
+      "form": [
+        -1
+      ]
+    },
+    {
+      "rank": 3,
       "team": "Athletic Club de Bobigny 1C",
       "logo": "assets/clubs/2021-02-09-4e38ac58-98c0-4bdf-964e-055ec7435159.webp",
       "points": 0,
@@ -17,37 +49,9 @@
       "form": []
     },
     {
-      "rank": 2,
+      "rank": 4,
       "team": "Villepinte Handball Club 1B",
       "logo": "assets/clubs/2026-07-16-daf470ab-c150-4c21-8135-e03ed9096337.webp",
-      "points": 0,
-      "played": 0,
-      "won": 0,
-      "drawn": 0,
-      "lost": 0,
-      "for": 0,
-      "against": 0,
-      "diff": 0,
-      "form": []
-    },
-    {
-      "rank": 3,
-      "team": "Romainville",
-      "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
-      "points": 0,
-      "played": 0,
-      "won": 0,
-      "drawn": 0,
-      "lost": 0,
-      "for": 0,
-      "against": 0,
-      "diff": 0,
-      "form": []
-    },
-    {
-      "rank": 4,
-      "team": "Lilas-Pre Handball",
-      "logo": "assets/clubs/2026-10-22-e8cd16e2-979b-49a4-a0d2-3efe3b512975.webp",
       "points": 0,
       "played": 0,
       "won": 0,

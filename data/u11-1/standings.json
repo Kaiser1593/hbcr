@@ -1,37 +1,73 @@
 {
   "competition": "U11 mixte 1 · Championnat Division 1",
-  "updated": "2026-12-04T14:25:59.718Z",
+  "updated": "2026-12-05T17:52:54.150Z",
   "table": [
     {
       "rank": 1,
-      "team": "Blanc-Mesnil Sport Handball",
-      "logo": "assets/clubs/2021-02-09-97c24ac6-eac4-45d9-b162-38aa35f8e17c.webp",
-      "points": 0,
-      "played": 0,
-      "won": 0,
+      "team": "Stade Olympique Rosny-Sous-Bois",
+      "logo": "assets/clubs/2016-07-06-57c02f9c-720c-4a1d-b5f2-4167fadc9298.webp",
+      "points": 3,
+      "played": 1,
+      "won": 1,
       "drawn": 0,
       "lost": 0,
-      "for": 0,
-      "against": 0,
-      "diff": 0,
-      "form": []
+      "for": 25,
+      "against": 19,
+      "diff": 6,
+      "form": [
+        1
+      ]
     },
     {
       "rank": 2,
-      "team": "Villemomble Handball",
-      "logo": "assets/clubs/2023-08-30-af255a31-2107-41d0-b2f7-4718619043b5.webp",
-      "points": 0,
-      "played": 0,
-      "won": 0,
+      "team": "Romainville",
+      "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "points": 3,
+      "played": 1,
+      "won": 1,
       "drawn": 0,
       "lost": 0,
-      "for": 0,
-      "against": 0,
-      "diff": 0,
-      "form": []
+      "for": 24,
+      "against": 18,
+      "diff": 6,
+      "form": [
+        1
+      ]
     },
     {
       "rank": 3,
+      "team": "Blanc-Mesnil Sport Handball",
+      "logo": "assets/clubs/2021-02-09-97c24ac6-eac4-45d9-b162-38aa35f8e17c.webp",
+      "points": 1,
+      "played": 1,
+      "won": 0,
+      "drawn": 0,
+      "lost": 1,
+      "for": 19,
+      "against": 25,
+      "diff": -6,
+      "form": [
+        -1
+      ]
+    },
+    {
+      "rank": 4,
+      "team": "Villemomble Handball",
+      "logo": "assets/clubs/2023-08-30-af255a31-2107-41d0-b2f7-4718619043b5.webp",
+      "points": 1,
+      "played": 1,
+      "won": 0,
+      "drawn": 0,
+      "lost": 1,
+      "for": 18,
+      "against": 24,
+      "diff": -6,
+      "form": [
+        -1
+      ]
+    },
+    {
+      "rank": 5,
       "team": "Handball Club de Livry-Gargan",
       "logo": "assets/clubs/2021-02-09-31643b37-e44b-4e16-8470-ab0375071c86.webp",
       "points": 0,
@@ -45,7 +81,7 @@
       "form": []
     },
     {
-      "rank": 4,
+      "rank": 6,
       "team": "Villepinte Handball Club",
       "logo": "assets/clubs/2026-07-16-daf470ab-c150-4c21-8135-e03ed9096337.webp",
       "points": 0,
@@ -59,21 +95,7 @@
       "form": []
     },
     {
-      "rank": 5,
-      "team": "Romainville",
-      "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
-      "points": 0,
-      "played": 0,
-      "won": 0,
-      "drawn": 0,
-      "lost": 0,
-      "for": 0,
-      "against": 0,
-      "diff": 0,
-      "form": []
-    },
-    {
-      "rank": 6,
+      "rank": 7,
       "team": "Tremblay-En-France Handball",
       "logo": "assets/clubs/2021-07-26-3f4be8be-e1f1-4361-aa5d-998a32526326.webp",
       "points": 0,
@@ -87,23 +109,9 @@
       "form": []
     },
     {
-      "rank": 7,
+      "rank": 8,
       "team": "Montreuil Handball",
       "logo": "assets/clubs/2021-11-26-c0c6a59c-1cfb-4f76-92a8-60b8d7089d81.webp",
-      "points": 0,
-      "played": 0,
-      "won": 0,
-      "drawn": 0,
-      "lost": 0,
-      "for": 0,
-      "against": 0,
-      "diff": 0,
-      "form": []
-    },
-    {
-      "rank": 8,
-      "team": "Stade Olympique Rosny-Sous-Bois",
-      "logo": "assets/clubs/2016-07-06-57c02f9c-720c-4a1d-b5f2-4167fadc9298.webp",
       "points": 0,
       "played": 0,
       "won": 0,

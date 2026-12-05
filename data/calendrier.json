@@ -1,56 +1,6 @@
 {
-  "updated": "2026-12-04T14:26:05.076Z",
+  "updated": "2026-12-05T17:53:00.374Z",
   "matches": [
-    {
-      "collectif": "u11-1",
-      "label": "U11 1",
-      "date": "2026-12-05T13:00:00",
-      "competition": "U11 mixte 1 · Championnat Division 1",
-      "home": "Villemomble Handball",
-      "away": "Romainville",
-      "homeLogo": "assets/clubs/2023-08-30-af255a31-2107-41d0-b2f7-4718619043b5.webp",
-      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
-    },
-    {
-      "collectif": "u13f",
-      "label": "U13F",
-      "date": "2026-12-05T13:30:00",
-      "competition": "U13 filles · Championnat Division 4",
-      "home": "Romainville",
-      "away": "Lilas-Pre Handball",
-      "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
-      "awayLogo": "assets/clubs/2026-10-22-e8cd16e2-979b-49a4-a0d2-3efe3b512975.webp"
-    },
-    {
-      "collectif": "u13g-1",
-      "label": "U13G 1",
-      "date": "2026-12-05T15:00:00",
-      "competition": "U13 garçons 1 · Championnat Division 1",
-      "home": "Romainville",
-      "away": "Handball Club de Livry-Gargan",
-      "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
-      "awayLogo": "assets/clubs/2021-02-09-31643b37-e44b-4e16-8470-ab0375071c86.webp"
-    },
-    {
-      "collectif": "u11-2",
-      "label": "U11 2",
-      "date": "2026-12-05T15:30:00",
-      "competition": "U11 mixte 2 · Championnat Division 4",
-      "home": "Neuilly-Plaisance Sports 1B",
-      "away": "Romainville",
-      "homeLogo": "assets/clubs/2023-01-01-ad883536-9e8a-491f-86ba-8b1cd6cc52cc.webp",
-      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
-    },
-    {
-      "collectif": "u13g-2",
-      "label": "U13G 2",
-      "date": "2026-12-05T16:30:00",
-      "competition": "U13 garçons 2 · Championnat Division 4",
-      "home": "Romainville",
-      "away": "Lilas-Pre Handball",
-      "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
-      "awayLogo": "assets/clubs/2026-10-22-e8cd16e2-979b-49a4-a0d2-3efe3b512975.webp"
-    },
     {
       "collectif": "sf1",
       "label": "SF1",

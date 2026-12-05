@@ -1,6 +1,6 @@
 {
   "club": "Romainville",
-  "updated": "2026-12-04T14:25:12.448Z",
+  "updated": "2026-12-05T17:52:04.219Z",
   "source": "ffhandball.fr",
   "matches": [
     {
@@ -12,7 +12,10 @@
       "away": "Handball Club de Livry-Gargan",
       "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
       "awayLogo": "assets/clubs/2021-02-09-31643b37-e44b-4e16-8470-ab0375071c86.webp",
-      "score": null
+      "score": [
+        13,
+        52
+      ]
     },
     {
       "id": "2798447",
