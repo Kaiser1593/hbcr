@@ -1,6 +1,6 @@
 {
   "competition": "U15 garçons 1 · Championnat Division 2",
-  "updated": "2026-12-05T23:57:50.808Z",
+  "updated": "2026-12-06T17:45:56.085Z",
   "table": [
     {
       "rank": 1,
@@ -36,6 +36,38 @@
     },
     {
       "rank": 3,
+      "team": "Romainville",
+      "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "points": 3,
+      "played": 1,
+      "won": 1,
+      "drawn": 0,
+      "lost": 0,
+      "for": 31,
+      "against": 22,
+      "diff": 9,
+      "form": [
+        1
+      ]
+    },
+    {
+      "rank": 4,
+      "team": "Villepinte Handball Club",
+      "logo": "assets/clubs/2026-07-16-daf470ab-c150-4c21-8135-e03ed9096337.webp",
+      "points": 1,
+      "played": 1,
+      "won": 0,
+      "drawn": 0,
+      "lost": 1,
+      "for": 22,
+      "against": 31,
+      "diff": -9,
+      "form": [
+        -1
+      ]
+    },
+    {
+      "rank": 5,
       "team": "Stade Olympique Rosny-Sous-Bois",
       "logo": "assets/clubs/2016-07-06-57c02f9c-720c-4a1d-b5f2-4167fadc9298.webp",
       "points": 1,
@@ -51,7 +83,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 6,
       "team": "Usm Audonienne Saint-Ouen",
       "logo": "assets/clubs/2015-07-11-08c6ec99-bd15-4e7c-a838-00ade1772bef.webp",
       "points": 1,
@@ -67,37 +99,9 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 7,
       "team": "Handball Club de Livry-Gargan 1B",
       "logo": "assets/clubs/2021-02-09-31643b37-e44b-4e16-8470-ab0375071c86.webp",
-      "points": 0,
-      "played": 0,
-      "won": 0,
-      "drawn": 0,
-      "lost": 0,
-      "for": 0,
-      "against": 0,
-      "diff": 0,
-      "form": []
-    },
-    {
-      "rank": 6,
-      "team": "Romainville",
-      "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
-      "points": 0,
-      "played": 0,
-      "won": 0,
-      "drawn": 0,
-      "lost": 0,
-      "for": 0,
-      "against": 0,
-      "diff": 0,
-      "form": []
-    },
-    {
-      "rank": 7,
-      "team": "Villepinte Handball Club",
-      "logo": "assets/clubs/2026-07-16-daf470ab-c150-4c21-8135-e03ed9096337.webp",
       "points": 0,
       "played": 0,
       "won": 0,

@@ -1,6 +1,6 @@
 {
   "competition": "U13 filles · Championnat Division 4",
-  "updated": "2026-12-05T23:57:12.660Z",
+  "updated": "2026-12-06T17:45:16.495Z",
   "table": [
     {
       "rank": 1,
@@ -20,6 +20,38 @@
     },
     {
       "rank": 2,
+      "team": "Villepinte Handball Club 1B",
+      "logo": "assets/clubs/2026-07-16-daf470ab-c150-4c21-8135-e03ed9096337.webp",
+      "points": 3,
+      "played": 1,
+      "won": 1,
+      "drawn": 0,
+      "lost": 0,
+      "for": 18,
+      "against": 5,
+      "diff": 13,
+      "form": [
+        1
+      ]
+    },
+    {
+      "rank": 3,
+      "team": "Handball Club de Clichy-Sous-Bois",
+      "logo": "assets/clubs/2026-09-23-dff7bbe1-6c4b-49dd-8500-fd63c7220ce0.webp",
+      "points": 1,
+      "played": 1,
+      "won": 0,
+      "drawn": 0,
+      "lost": 1,
+      "for": 5,
+      "against": 18,
+      "diff": -13,
+      "form": [
+        -1
+      ]
+    },
+    {
+      "rank": 4,
       "team": "Lilas-Pre Handball",
       "logo": "assets/clubs/2026-10-22-e8cd16e2-979b-49a4-a0d2-3efe3b512975.webp",
       "points": 1,
@@ -35,37 +67,9 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 5,
       "team": "Athletic Club de Bobigny 1C",
       "logo": "assets/clubs/2021-02-09-4e38ac58-98c0-4bdf-964e-055ec7435159.webp",
-      "points": 0,
-      "played": 0,
-      "won": 0,
-      "drawn": 0,
-      "lost": 0,
-      "for": 0,
-      "against": 0,
-      "diff": 0,
-      "form": []
-    },
-    {
-      "rank": 4,
-      "team": "Villepinte Handball Club 1B",
-      "logo": "assets/clubs/2026-07-16-daf470ab-c150-4c21-8135-e03ed9096337.webp",
-      "points": 0,
-      "played": 0,
-      "won": 0,
-      "drawn": 0,
-      "lost": 0,
-      "for": 0,
-      "against": 0,
-      "diff": 0,
-      "form": []
-    },
-    {
-      "rank": 5,
-      "team": "Handball Club de Clichy-Sous-Bois",
-      "logo": "assets/clubs/2026-09-23-dff7bbe1-6c4b-49dd-8500-fd63c7220ce0.webp",
       "points": 0,
       "played": 0,
       "won": 0,

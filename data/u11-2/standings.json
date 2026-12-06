@@ -1,9 +1,25 @@
 {
   "competition": "U11 mixte 2 · Championnat Division 4",
-  "updated": "2026-12-05T23:58:06.031Z",
+  "updated": "2026-12-06T17:46:12.819Z",
   "table": [
     {
       "rank": 1,
+      "team": "Aulnay Handball",
+      "logo": "assets/clubs/2025-09-03-aeb9cabb-95a0-457e-92f4-92c63c5f4fab.webp",
+      "points": 3,
+      "played": 1,
+      "won": 1,
+      "drawn": 0,
+      "lost": 0,
+      "for": 9,
+      "against": 4,
+      "diff": 5,
+      "form": [
+        1
+      ]
+    },
+    {
+      "rank": 2,
       "team": "Neuilly-Plaisance Sports 1B",
       "logo": "assets/clubs/2023-01-01-ad883536-9e8a-491f-86ba-8b1cd6cc52cc.webp",
       "points": 3,
@@ -19,7 +35,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "team": "Athletic Club de Bobigny",
       "logo": "assets/clubs/2021-02-09-4e38ac58-98c0-4bdf-964e-055ec7435159.webp",
       "points": 3,
@@ -35,7 +51,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "team": "Tremblay-En-France Handball 1B",
       "logo": "assets/clubs/2021-07-26-3f4be8be-e1f1-4361-aa5d-998a32526326.webp",
       "points": 1,
@@ -51,7 +67,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "team": "Romainville",
       "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
       "points": 1,
@@ -67,32 +83,20 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "team": "Blanc-Mesnil Sport Handball 1B",
       "logo": "assets/clubs/2021-02-09-97c24ac6-eac4-45d9-b162-38aa35f8e17c.webp",
-      "points": 0,
-      "played": 0,
+      "points": 1,
+      "played": 1,
       "won": 0,
       "drawn": 0,
-      "lost": 0,
-      "for": 0,
-      "against": 0,
-      "diff": 0,
-      "form": []
-    },
-    {
-      "rank": 6,
-      "team": "Aulnay Handball",
-      "logo": "assets/clubs/2025-09-03-aeb9cabb-95a0-457e-92f4-92c63c5f4fab.webp",
-      "points": 0,
-      "played": 0,
-      "won": 0,
-      "drawn": 0,
-      "lost": 0,
-      "for": 0,
-      "against": 0,
-      "diff": 0,
-      "form": []
+      "lost": 1,
+      "for": 4,
+      "against": 9,
+      "diff": -5,
+      "form": [
+        -1
+      ]
     },
     {
       "rank": 7,

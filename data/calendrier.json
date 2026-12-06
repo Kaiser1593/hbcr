@@ -1,66 +1,6 @@
 {
-  "updated": "2026-12-05T23:58:06.034Z",
+  "updated": "2026-12-06T17:46:12.821Z",
   "matches": [
-    {
-      "collectif": "u15f",
-      "label": "U15F",
-      "date": "2026-12-06T10:00:00",
-      "competition": "U15 filles · Championnat Division 3",
-      "home": "Romainville",
-      "away": "Villepinte Handball Club 1B",
-      "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
-      "awayLogo": "assets/clubs/2026-07-16-daf470ab-c150-4c21-8135-e03ed9096337.webp"
-    },
-    {
-      "collectif": "u15g-2",
-      "label": "U15G 2",
-      "date": "2026-12-06T12:00:00",
-      "competition": "U15 garçons 2 · Championnat Division 3",
-      "home": "Romainville",
-      "away": "Lilas-Pre Handball",
-      "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
-      "awayLogo": "assets/clubs/2026-10-22-e8cd16e2-979b-49a4-a0d2-3efe3b512975.webp"
-    },
-    {
-      "collectif": "u18f",
-      "label": "U18F",
-      "date": "2026-12-06T12:00:00",
-      "competition": "U18 filles · Phase de poules",
-      "home": "Villemomble Handball",
-      "away": "Romainville",
-      "homeLogo": "assets/clubs/2023-08-30-af255a31-2107-41d0-b2f7-4718619043b5.webp",
-      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
-    },
-    {
-      "collectif": "sm1",
-      "label": "SM1",
-      "date": "2026-12-06T14:00:00",
-      "competition": "+16M 1ère Division Territoriale",
-      "home": "Villemomble Handball 1C",
-      "away": "Romainville",
-      "homeLogo": "assets/clubs/2023-08-30-af255a31-2107-41d0-b2f7-4718619043b5.webp",
-      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
-    },
-    {
-      "collectif": "u18g",
-      "label": "U18G",
-      "date": "2026-12-06T14:00:00",
-      "competition": "U18 garçons · Championnat Division 1",
-      "home": "Handball Club de Gagny",
-      "away": "Romainville",
-      "homeLogo": "assets/clubs/2025-09-26-ecb753ef-ac66-459a-849b-b5caaa00e5d8.webp",
-      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
-    },
-    {
-      "collectif": "u15g-1",
-      "label": "U15G 1",
-      "date": "2026-12-06T14:15:00",
-      "competition": "U15 garçons 1 · Championnat Division 2",
-      "home": "Villepinte Handball Club",
-      "away": "Romainville",
-      "homeLogo": "assets/clubs/2026-07-16-daf470ab-c150-4c21-8135-e03ed9096337.webp",
-      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
-    },
     {
       "collectif": "u11-1",
       "label": "U11 1",

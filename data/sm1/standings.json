@@ -1,6 +1,6 @@
 {
   "competition": "+16M 1ère Division Territoriale",
-  "updated": "2026-12-05T23:57:06.801Z",
+  "updated": "2026-12-06T17:45:10.814Z",
   "table": [
     {
       "rank": 1,
@@ -24,6 +24,26 @@
     },
     {
       "rank": 2,
+      "team": "Saint-Denis Handball 1B",
+      "logo": "assets/clubs/2022-09-03-b49f9e57-a8ed-4c0a-bf8a-6839e1efe310.webp",
+      "points": 23,
+      "played": 9,
+      "won": 7,
+      "drawn": 0,
+      "lost": 2,
+      "for": 284,
+      "against": 244,
+      "diff": 40,
+      "form": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "rank": 3,
       "team": "Club Municipal D'Aubervilliers 1B",
       "logo": "assets/clubs/2021-02-09-4b454dab-b1a7-4c8d-8733-0ef04878e2a9.webp",
       "points": 22,
@@ -43,27 +63,47 @@
       ]
     },
     {
-      "rank": 3,
-      "team": "Saint-Denis Handball",
-      "logo": "assets/clubs/2022-09-03-b49f9e57-a8ed-4c0a-bf8a-6839e1efe310.webp",
-      "points": 20,
-      "played": 8,
+      "rank": 4,
+      "team": "Romainville",
+      "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "points": 21,
+      "played": 9,
       "won": 6,
       "drawn": 0,
-      "lost": 2,
-      "for": 253,
-      "against": 215,
-      "diff": 38,
+      "lost": 3,
+      "for": 313,
+      "against": 289,
+      "diff": 24,
       "form": [
         1,
         1,
         1,
         1,
-        -1
+        1
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
+      "team": "Athletic Club de Bobigny",
+      "logo": "assets/clubs/2021-02-09-4e38ac58-98c0-4bdf-964e-055ec7435159.webp",
+      "points": 19,
+      "played": 9,
+      "won": 5,
+      "drawn": 0,
+      "lost": 4,
+      "for": 297,
+      "against": 266,
+      "diff": 31,
+      "form": [
+        -1,
+        -1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "rank": 6,
       "team": "Lilas-Pre Handball",
       "logo": "assets/clubs/2026-10-22-e8cd16e2-979b-49a4-a0d2-3efe3b512975.webp",
       "points": 19,
@@ -83,7 +123,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 7,
       "team": "Montfermeil Handball 1B",
       "logo": "assets/clubs/2021-02-09-39ea79f7-51ca-4b91-b2fb-249ba3c4e1a5.webp",
       "points": 18,
@@ -103,27 +143,7 @@
       ]
     },
     {
-      "rank": 6,
-      "team": "Romainville",
-      "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
-      "points": 18,
-      "played": 8,
-      "won": 5,
-      "drawn": 0,
-      "lost": 3,
-      "for": 274,
-      "against": 257,
-      "diff": 17,
-      "form": [
-        -1,
-        1,
-        1,
-        1,
-        1
-      ]
-    },
-    {
-      "rank": 7,
+      "rank": 8,
       "team": "Association Sportive de Bondy 1B",
       "logo": "assets/clubs/2026-10-22-02b8929f-f694-4e62-b397-f0628feb70ec.webp",
       "points": 18,
@@ -143,7 +163,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "team": "Aulnay Handball 1B",
       "logo": "assets/clubs/2025-09-03-aeb9cabb-95a0-457e-92f4-92c63c5f4fab.webp",
       "points": 17,
@@ -163,37 +183,17 @@
       ]
     },
     {
-      "rank": 9,
-      "team": "Athletic Club de Bobigny",
-      "logo": "assets/clubs/2021-02-09-4e38ac58-98c0-4bdf-964e-055ec7435159.webp",
-      "points": 16,
-      "played": 8,
-      "won": 4,
-      "drawn": 0,
-      "lost": 4,
-      "for": 250,
-      "against": 240,
-      "diff": 10,
-      "form": [
-        -1,
-        1,
-        -1,
-        -1,
-        -1
-      ]
-    },
-    {
       "rank": 10,
       "team": "Stade Olympique Rosny-Sous-Bois 1B",
       "logo": "assets/clubs/2016-07-06-57c02f9c-720c-4a1d-b5f2-4167fadc9298.webp",
-      "points": 10,
-      "played": 8,
+      "points": 11,
+      "played": 9,
       "won": 1,
       "drawn": 0,
-      "lost": 7,
-      "for": 210,
-      "against": 295,
-      "diff": -85,
+      "lost": 8,
+      "for": 236,
+      "against": 342,
+      "diff": -106,
       "form": [
         -1,
         -1,
@@ -206,14 +206,14 @@
       "rank": 11,
       "team": "Villemomble Handball 1C",
       "logo": "assets/clubs/2023-08-30-af255a31-2107-41d0-b2f7-4718619043b5.webp",
-      "points": 8,
-      "played": 8,
+      "points": 9,
+      "played": 9,
       "won": 1,
       "drawn": 0,
-      "lost": 7,
-      "for": 172,
-      "against": 264,
-      "diff": -92,
+      "lost": 8,
+      "for": 204,
+      "against": 303,
+      "diff": -99,
       "form": [
         -1,
         -1,
@@ -226,14 +226,14 @@
       "rank": 12,
       "team": "Handball Club de Gagny 1B",
       "logo": "assets/clubs/2025-09-26-ecb753ef-ac66-459a-849b-b5caaa00e5d8.webp",
-      "points": 8,
-      "played": 8,
+      "points": 9,
+      "played": 9,
       "won": 0,
       "drawn": 0,
-      "lost": 8,
-      "for": 207,
-      "against": 267,
-      "diff": -60,
+      "lost": 9,
+      "for": 236,
+      "against": 298,
+      "diff": -62,
       "form": [
         -1,
         -1,

@@ -1,6 +1,6 @@
 {
   "competition": "U18 filles · Phase de poules",
-  "updated": "2026-12-05T23:57:41.063Z",
+  "updated": "2026-12-06T17:45:45.290Z",
   "table": [
     {
       "rank": 1,
@@ -26,24 +26,44 @@
       "rank": 2,
       "team": "Romainville",
       "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
-      "points": 13,
-      "played": 5,
-      "won": 4,
+      "points": 16,
+      "played": 6,
+      "won": 5,
       "drawn": 0,
       "lost": 1,
-      "for": 185,
-      "against": 116,
-      "diff": 69,
+      "for": 215,
+      "against": 135,
+      "diff": 80,
       "form": [
         1,
         1,
         1,
-        1,
-        -1
+        -1,
+        1
       ]
     },
     {
       "rank": 3,
+      "team": "Montreuil Handball",
+      "logo": "assets/clubs/2021-11-26-c0c6a59c-1cfb-4f76-92a8-60b8d7089d81.webp",
+      "points": 11,
+      "played": 6,
+      "won": 2,
+      "drawn": 1,
+      "lost": 3,
+      "for": 161,
+      "against": 206,
+      "diff": -45,
+      "form": [
+        -1,
+        -1,
+        -1,
+        1,
+        1
+      ]
+    },
+    {
+      "rank": 4,
       "team": "Athletic Club de Bobigny",
       "logo": "assets/clubs/2021-02-09-4e38ac58-98c0-4bdf-964e-055ec7435159.webp",
       "points": 10,
@@ -63,37 +83,17 @@
       ]
     },
     {
-      "rank": 4,
-      "team": "Montreuil Handball",
-      "logo": "assets/clubs/2021-11-26-c0c6a59c-1cfb-4f76-92a8-60b8d7089d81.webp",
-      "points": 8,
-      "played": 5,
-      "won": 1,
-      "drawn": 1,
-      "lost": 3,
-      "for": 122,
-      "against": 181,
-      "diff": -59,
-      "form": [
-        -1,
-        -1,
-        -1,
-        1,
-        -1
-      ]
-    },
-    {
       "rank": 5,
       "team": "Entente Pantin/Noisy-Le-Sec",
       "logo": null,
-      "points": 8,
-      "played": 5,
+      "points": 9,
+      "played": 6,
       "won": 1,
       "drawn": 1,
-      "lost": 3,
-      "for": 127,
-      "against": 203,
-      "diff": -76,
+      "lost": 4,
+      "for": 152,
+      "against": 242,
+      "diff": -90,
       "form": [
         -1,
         -1,
@@ -106,19 +106,19 @@
       "rank": 6,
       "team": "Villemomble Handball",
       "logo": "assets/clubs/2023-08-30-af255a31-2107-41d0-b2f7-4718619043b5.webp",
-      "points": 6,
-      "played": 5,
+      "points": 7,
+      "played": 6,
       "won": 1,
       "drawn": 0,
-      "lost": 4,
-      "for": 139,
-      "against": 150,
-      "diff": -11,
+      "lost": 5,
+      "for": 158,
+      "against": 180,
+      "diff": -22,
       "form": [
         -1,
         -1,
-        -1,
         1,
+        -1,
         -1
       ]
     }

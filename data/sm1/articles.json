@@ -13,6 +13,20 @@
       "journee": 8,
       "opp": "Athletic Club de Bobigny",
       "opp_logo": "assets/clubs/2021-02-09-4e38ac58-98c0-4bdf-964e-055ec7435159.webp"
+    },
+    "2637972": {
+      "id": "2637972",
+      "date": "2026-12-06T14:00:00",
+      "file": "actu-match-2026-12-06-villemomble.html",
+      "tag": "Victoire",
+      "tag_gold": true,
+      "title": "Romainville s'impose face à Villemomble",
+      "lead": "Les Romainvillois s'imposent 39 à 32 chez Villemomble Handball, lors de la 9e journée de championnat.",
+      "us": 39,
+      "them": 32,
+      "journee": 9,
+      "opp": "Villemomble Handball",
+      "opp_logo": "assets/clubs/2023-08-30-af255a31-2107-41d0-b2f7-4718619043b5.webp"
     }
   }
 }
