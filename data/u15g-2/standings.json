@@ -1,6 +1,6 @@
 {
   "competition": "U15 garçons 2 · Championnat Division 3",
-  "updated": "2026-12-06T17:46:01.907Z",
+  "updated": "2026-12-07T16:42:10.671Z",
   "table": [
     {
       "rank": 1,
@@ -40,12 +40,12 @@
       "logo": "assets/clubs/2026-10-22-e8cd16e2-979b-49a4-a0d2-3efe3b512975.webp",
       "points": 3,
       "played": 1,
-      "won": 0,
+      "won": 1,
       "drawn": 0,
       "lost": 0,
-      "for": 0,
+      "for": 10,
       "against": 0,
-      "diff": 0,
+      "diff": 10,
       "form": [
         1
       ]
@@ -92,8 +92,8 @@
       "drawn": 0,
       "lost": 1,
       "for": 0,
-      "against": 0,
-      "diff": 0,
+      "against": 10,
+      "diff": -10,
       "form": [
         -1
       ]

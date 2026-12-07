@@ -1,25 +1,25 @@
 {
   "competition": "+16F 1ère Division Territoriale",
-  "updated": "2026-12-06T17:45:32.774Z",
+  "updated": "2026-12-07T16:41:42.193Z",
   "table": [
     {
       "rank": 1,
       "team": "Athletic Club de Bobigny 1B",
       "logo": "assets/clubs/2021-02-09-4e38ac58-98c0-4bdf-964e-055ec7435159.webp",
-      "points": 24,
-      "played": 8,
-      "won": 8,
+      "points": 27,
+      "played": 9,
+      "won": 9,
       "drawn": 0,
       "lost": 0,
-      "for": 281,
-      "against": 175,
-      "diff": 106,
+      "for": 348,
+      "against": 192,
+      "diff": 156,
       "form": [
         1,
         1,
         1,
         1,
-        -1
+        1
       ]
     },
     {
@@ -146,14 +146,14 @@
       "rank": 8,
       "team": "Pantin/Noisy-Le-Sec +16F",
       "logo": null,
-      "points": 8,
-      "played": 8,
+      "points": 9,
+      "played": 9,
       "won": 0,
       "drawn": 0,
-      "lost": 8,
-      "for": 159,
-      "against": 297,
-      "diff": -138,
+      "lost": 9,
+      "for": 176,
+      "against": 364,
+      "diff": -188,
       "form": [
         -1,
         -1,
