@@ -1,0 +1,26 @@
+name: Déploiement hebdomadaire Netlify
+
+# Le robot « Mise à jour des matchs » commite souvent, mais Netlify ignore ses commits (voir netlify.toml).
+# Ce workflow déclenche UN déploiement par semaine pour publier tout ce que le robot a ajouté
+# (résultats, classements, calendrier, articles de match, logos).
+
+on:
+  schedule:
+    # Lundi 10 h UTC (11 h ou 12 h à Paris) : après les passages du robot du lundi matin (5 h, 6 h, 9 h UTC)
+    - cron: '0 10 * * 1'
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Lancer le build hook Netlify
+        env:
+          NETLIFY_BUILD_HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
+        run: |
+          if [ -z "$NETLIFY_BUILD_HOOK" ]; then
+            echo "Secret NETLIFY_BUILD_HOOK absent : rien déclenché."
+            exit 1
+          fi
+          curl --fail --silent --show-error -X POST -d '{}' "${NETLIFY_BUILD_HOOK}?trigger_title=Deploiement+hebdomadaire"
+          echo "Déploiement Netlify demandé."

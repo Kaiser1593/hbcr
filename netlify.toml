@@ -1,0 +1,10 @@
+# Configuration Netlify.
+# Site statique : pas de commande de build, on publie la racine du dépôt.
+[build]
+  publish = "."
+  # Netlify saute le déploiement quand cette commande se termine avec le code 0.
+  # On saute : le dernier commit vient du robot (hbcr-bot) ET le build n'a pas été lancé par le build hook.
+  # Résultat : les commits du robot (toutes les 3 h le week-end) ne déploient rien ;
+  # seul le déploiement hebdomadaire (.github/workflows/deploy-netlify.yml, via build hook) publie les nouveautés.
+  # Les commits faits par un humain déploient normalement.
+  ignore = '[ "$(git log -1 --pretty=%an)" = "hbcr-bot" ] && [ -z "$INCOMING_HOOK_URL" ]'
