@@ -1,25 +1,60 @@
 {
   "competition": "U15 garçons 1 · Championnat Division 2",
-  "updated": "2026-12-11T22:58:09.995Z",
+  "updated": "2026-12-13T05:55:06.193Z",
   "table": [
     {
       "rank": 1,
-      "team": "Bondy/Blanc-Mesnil 1B",
-      "logo": null,
-      "points": 3,
-      "played": 1,
-      "won": 1,
+      "team": "Romainville",
+      "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "points": 6,
+      "played": 2,
+      "won": 2,
       "drawn": 0,
       "lost": 0,
-      "for": 51,
-      "against": 22,
-      "diff": 29,
+      "for": 82,
+      "against": 47,
+      "diff": 35,
       "form": [
+        1,
         1
       ]
     },
     {
       "rank": 2,
+      "team": "Bondy/Blanc-Mesnil 1B",
+      "logo": null,
+      "points": 5,
+      "played": 2,
+      "won": 1,
+      "drawn": 1,
+      "lost": 0,
+      "for": 73,
+      "against": 44,
+      "diff": 29,
+      "form": [
+        1,
+        0
+      ]
+    },
+    {
+      "rank": 3,
+      "team": "Villepinte Handball Club",
+      "logo": "assets/clubs/2026-07-16-daf470ab-c150-4c21-8135-e03ed9096337.webp",
+      "points": 4,
+      "played": 2,
+      "won": 1,
+      "drawn": 0,
+      "lost": 1,
+      "for": 57,
+      "against": 63,
+      "diff": -6,
+      "form": [
+        -1,
+        1
+      ]
+    },
+    {
+      "rank": 4,
       "team": "Neuilly-Plaisance Sports",
       "logo": "assets/clubs/2023-01-01-ad883536-9e8a-491f-86ba-8b1cd6cc52cc.webp",
       "points": 3,
@@ -35,66 +70,36 @@
       ]
     },
     {
-      "rank": 3,
-      "team": "Romainville",
-      "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
-      "points": 3,
-      "played": 1,
-      "won": 1,
-      "drawn": 0,
-      "lost": 0,
-      "for": 31,
-      "against": 22,
-      "diff": 9,
-      "form": [
-        1
-      ]
-    },
-    {
-      "rank": 4,
-      "team": "Villepinte Handball Club",
-      "logo": "assets/clubs/2026-07-16-daf470ab-c150-4c21-8135-e03ed9096337.webp",
-      "points": 1,
-      "played": 1,
-      "won": 0,
-      "drawn": 0,
-      "lost": 1,
-      "for": 22,
-      "against": 31,
-      "diff": -9,
-      "form": [
-        -1
-      ]
-    },
-    {
       "rank": 5,
       "team": "Stade Olympique Rosny-Sous-Bois",
       "logo": "assets/clubs/2016-07-06-57c02f9c-720c-4a1d-b5f2-4167fadc9298.webp",
-      "points": 1,
-      "played": 1,
+      "points": 3,
+      "played": 2,
       "won": 0,
-      "drawn": 0,
+      "drawn": 1,
       "lost": 1,
-      "for": 26,
-      "against": 44,
+      "for": 48,
+      "against": 66,
       "diff": -18,
       "form": [
-        -1
+        -1,
+        0
       ]
     },
     {
       "rank": 6,
       "team": "Usm Audonienne Saint-Ouen",
       "logo": "assets/clubs/2015-07-11-08c6ec99-bd15-4e7c-a838-00ade1772bef.webp",
-      "points": 1,
-      "played": 1,
+      "points": 2,
+      "played": 2,
       "won": 0,
       "drawn": 0,
-      "lost": 1,
-      "for": 22,
-      "against": 51,
-      "diff": -29,
+      "lost": 2,
+      "for": 47,
+      "against": 102,
+      "diff": -55,
       "form": [
+        -1,
         -1
       ]
     },
@@ -102,15 +107,17 @@
       "rank": 7,
       "team": "Handball Club de Livry-Gargan 1B",
       "logo": "assets/clubs/2021-02-09-31643b37-e44b-4e16-8470-ab0375071c86.webp",
-      "points": 0,
-      "played": 0,
+      "points": 1,
+      "played": 1,
       "won": 0,
       "drawn": 0,
-      "lost": 0,
-      "for": 0,
-      "against": 0,
-      "diff": 0,
-      "form": []
+      "lost": 1,
+      "for": 32,
+      "against": 35,
+      "diff": -3,
+      "form": [
+        -1
+      ]
     }
   ]
 }

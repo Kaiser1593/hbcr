@@ -1,19 +1,19 @@
 {
   "competition": "U18 filles · Phase de poules",
-  "updated": "2026-12-11T22:57:59.764Z",
+  "updated": "2026-12-13T05:54:58.820Z",
   "table": [
     {
       "rank": 1,
       "team": "Noisy-Le-Grand Handball",
       "logo": "assets/clubs/2021-02-09-e7634555-ed5c-4d28-871e-3b3deaa64928.webp",
-      "points": 18,
-      "played": 6,
-      "won": 6,
+      "points": 21,
+      "played": 7,
+      "won": 7,
       "drawn": 0,
       "lost": 0,
-      "for": 228,
-      "against": 125,
-      "diff": 103,
+      "for": 277,
+      "against": 146,
+      "diff": 131,
       "form": [
         1,
         1,
@@ -64,6 +64,26 @@
     },
     {
       "rank": 4,
+      "team": "Entente Pantin/Noisy-Le-Sec",
+      "logo": null,
+      "points": 10,
+      "played": 7,
+      "won": 1,
+      "drawn": 1,
+      "lost": 5,
+      "for": 173,
+      "against": 291,
+      "diff": -118,
+      "form": [
+        -1,
+        -1,
+        1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "rank": 5,
       "team": "Athletic Club de Bobigny",
       "logo": "assets/clubs/2021-02-09-4e38ac58-98c0-4bdf-964e-055ec7435159.webp",
       "points": 10,
@@ -79,26 +99,6 @@
         1,
         -1,
         -1,
-        -1
-      ]
-    },
-    {
-      "rank": 5,
-      "team": "Entente Pantin/Noisy-Le-Sec",
-      "logo": null,
-      "points": 9,
-      "played": 6,
-      "won": 1,
-      "drawn": 1,
-      "lost": 4,
-      "for": 152,
-      "against": 242,
-      "diff": -90,
-      "form": [
-        -1,
-        -1,
-        -1,
-        1,
         -1
       ]
     },
