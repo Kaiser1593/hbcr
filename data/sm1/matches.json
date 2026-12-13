@@ -1,6 +1,6 @@
 {
   "club": "Romainville",
-  "updated": "2026-12-13T05:54:34.302Z",
+  "updated": "2026-12-13T21:13:25.891Z",
   "source": "ffhandball.fr",
   "matches": [
     {
@@ -138,7 +138,10 @@
       "away": "Handball Club de Gagny 1B",
       "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
       "awayLogo": "assets/clubs/2025-09-26-ecb753ef-ac66-459a-849b-b5caaa00e5d8.webp",
-      "score": null
+      "score": [
+        32,
+        30
+      ]
     }
   ]
 }

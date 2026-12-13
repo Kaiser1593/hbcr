@@ -1,6 +1,6 @@
 {
   "club": "Romainville",
-  "updated": "2026-12-13T05:54:50.002Z",
+  "updated": "2026-12-13T21:13:39.061Z",
   "source": "ffhandball.fr",
   "matches": [
     {
@@ -138,7 +138,10 @@
       "away": "Usma Saint-Ouen",
       "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
       "awayLogo": "assets/clubs/2015-07-11-08c6ec99-bd15-4e7c-a838-00ade1772bef.webp",
-      "score": null
+      "score": [
+        29,
+        23
+      ]
     }
   ]
 }

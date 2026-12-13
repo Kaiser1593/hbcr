@@ -1,6 +1,6 @@
 {
   "competition": "U13 garçons 2 · Championnat Division 4",
-  "updated": "2026-12-13T05:54:47.861Z",
+  "updated": "2026-12-13T21:13:37.195Z",
   "table": [
     {
       "rank": 1,
@@ -21,23 +21,6 @@
     },
     {
       "rank": 2,
-      "team": "Romainville",
-      "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
-      "points": 4,
-      "played": 2,
-      "won": 1,
-      "drawn": 0,
-      "lost": 1,
-      "for": 17,
-      "against": 21,
-      "diff": -4,
-      "form": [
-        -1,
-        1
-      ]
-    },
-    {
-      "rank": 3,
       "team": "Blanc-Mesnil Sport Handball 1B",
       "logo": "assets/clubs/2021-02-09-97c24ac6-eac4-45d9-b162-38aa35f8e17c.webp",
       "points": 4,
@@ -50,6 +33,23 @@
       "diff": -12,
       "form": [
         1,
+        -1
+      ]
+    },
+    {
+      "rank": 3,
+      "team": "Handball Club de Drancy",
+      "logo": "assets/clubs/2026-09-23-e8175ea8-c95d-47de-8182-04a39ebaf197.webp",
+      "points": 4,
+      "played": 2,
+      "won": 1,
+      "drawn": 0,
+      "lost": 1,
+      "for": 38,
+      "against": 30,
+      "diff": 8,
+      "form": [
+        -1,
         -1
       ]
     },
@@ -87,23 +87,6 @@
     },
     {
       "rank": 6,
-      "team": "Handball Club de Drancy",
-      "logo": "assets/clubs/2026-09-23-e8175ea8-c95d-47de-8182-04a39ebaf197.webp",
-      "points": 2,
-      "played": 2,
-      "won": 0,
-      "drawn": 0,
-      "lost": 2,
-      "for": 13,
-      "against": 19,
-      "diff": -6,
-      "form": [
-        -1,
-        -1
-      ]
-    },
-    {
-      "rank": 7,
       "team": "Saint-Denis Handball",
       "logo": "assets/clubs/2022-09-03-b49f9e57-a8ed-4c0a-bf8a-6839e1efe310.webp",
       "points": 2,
@@ -117,6 +100,23 @@
       "form": [
         -1,
         -1
+      ]
+    },
+    {
+      "rank": 7,
+      "team": "Romainville",
+      "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "points": 2,
+      "played": 2,
+      "won": 0,
+      "drawn": 0,
+      "lost": 2,
+      "for": 28,
+      "against": 46,
+      "diff": -18,
+      "form": [
+        -1,
+        1
       ]
     }
   ]

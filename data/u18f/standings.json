@@ -1,6 +1,6 @@
 {
   "competition": "U18 filles · Phase de poules",
-  "updated": "2026-12-13T05:54:58.820Z",
+  "updated": "2026-12-13T21:13:47.151Z",
   "table": [
     {
       "rank": 1,
@@ -26,19 +26,19 @@
       "rank": 2,
       "team": "Romainville",
       "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
-      "points": 16,
-      "played": 6,
-      "won": 5,
+      "points": 19,
+      "played": 7,
+      "won": 6,
       "drawn": 0,
       "lost": 1,
-      "for": 215,
-      "against": 135,
-      "diff": 80,
+      "for": 255,
+      "against": 151,
+      "diff": 104,
       "form": [
         1,
         1,
-        1,
         -1,
+        1,
         1
       ]
     },
@@ -46,24 +46,64 @@
       "rank": 3,
       "team": "Montreuil Handball",
       "logo": "assets/clubs/2021-11-26-c0c6a59c-1cfb-4f76-92a8-60b8d7089d81.webp",
-      "points": 11,
-      "played": 6,
+      "points": 12,
+      "played": 7,
       "won": 2,
       "drawn": 1,
-      "lost": 3,
-      "for": 161,
-      "against": 206,
-      "diff": -45,
+      "lost": 4,
+      "for": 177,
+      "against": 246,
+      "diff": -69,
       "form": [
         -1,
         -1,
-        -1,
         1,
-        1
+        1,
+        -1
       ]
     },
     {
       "rank": 4,
+      "team": "Athletic Club de Bobigny",
+      "logo": "assets/clubs/2021-02-09-4e38ac58-98c0-4bdf-964e-055ec7435159.webp",
+      "points": 11,
+      "played": 7,
+      "won": 2,
+      "drawn": 0,
+      "lost": 5,
+      "for": 166,
+      "against": 200,
+      "diff": -34,
+      "form": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "rank": 5,
+      "team": "Villemomble Handball",
+      "logo": "assets/clubs/2023-08-30-af255a31-2107-41d0-b2f7-4718619043b5.webp",
+      "points": 10,
+      "played": 7,
+      "won": 2,
+      "drawn": 0,
+      "lost": 5,
+      "for": 192,
+      "against": 206,
+      "diff": -14,
+      "form": [
+        -1,
+        1,
+        -1,
+        -1,
+        1
+      ]
+    },
+    {
+      "rank": 6,
       "team": "Entente Pantin/Noisy-Le-Sec",
       "logo": null,
       "points": 10,
@@ -74,46 +114,6 @@
       "for": 173,
       "against": 291,
       "diff": -118,
-      "form": [
-        -1,
-        -1,
-        1,
-        -1,
-        -1
-      ]
-    },
-    {
-      "rank": 5,
-      "team": "Athletic Club de Bobigny",
-      "logo": "assets/clubs/2021-02-09-4e38ac58-98c0-4bdf-964e-055ec7435159.webp",
-      "points": 10,
-      "played": 6,
-      "won": 2,
-      "drawn": 0,
-      "lost": 4,
-      "for": 140,
-      "against": 166,
-      "diff": -26,
-      "form": [
-        1,
-        1,
-        -1,
-        -1,
-        -1
-      ]
-    },
-    {
-      "rank": 6,
-      "team": "Villemomble Handball",
-      "logo": "assets/clubs/2023-08-30-af255a31-2107-41d0-b2f7-4718619043b5.webp",
-      "points": 7,
-      "played": 6,
-      "won": 1,
-      "drawn": 0,
-      "lost": 5,
-      "for": 158,
-      "against": 180,
-      "diff": -22,
       "form": [
         -1,
         -1,

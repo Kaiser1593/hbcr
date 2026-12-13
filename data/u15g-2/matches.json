@@ -1,6 +1,6 @@
 {
   "club": "Romainville",
-  "updated": "2026-12-13T05:55:08.669Z",
+  "updated": "2026-12-13T21:13:57.651Z",
   "source": "ffhandball.fr",
   "matches": [
     {
@@ -27,7 +27,10 @@
       "away": "Romainville",
       "homeLogo": "assets/clubs/2015-07-24-1caf2a4f-6469-49b1-9f86-67d1346776bf.webp",
       "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
-      "score": null
+      "score": [
+        30,
+        25
+      ]
     }
   ]
 }

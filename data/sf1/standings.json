@@ -1,6 +1,6 @@
 {
   "competition": "+16F 1ère Division Territoriale",
-  "updated": "2026-12-13T05:54:51.484Z",
+  "updated": "2026-12-13T21:13:40.367Z",
   "table": [
     {
       "rank": 1,
@@ -64,6 +64,26 @@
     },
     {
       "rank": 4,
+      "team": "Romainville",
+      "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "points": 20,
+      "played": 10,
+      "won": 5,
+      "drawn": 0,
+      "lost": 5,
+      "for": 247,
+      "against": 265,
+      "diff": -18,
+      "form": [
+        -1,
+        1,
+        -1,
+        1,
+        1
+      ]
+    },
+    {
+      "rank": 5,
       "team": "Noisy-Le-Grand Handball 1D",
       "logo": "assets/clubs/2021-02-09-e7634555-ed5c-4d28-871e-3b3deaa64928.webp",
       "points": 19,
@@ -83,43 +103,23 @@
       ]
     },
     {
-      "rank": 5,
-      "team": "Romainville",
-      "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
-      "points": 17,
-      "played": 9,
-      "won": 4,
-      "drawn": 0,
-      "lost": 5,
-      "for": 218,
-      "against": 242,
-      "diff": -24,
-      "form": [
-        -1,
-        -1,
-        1,
-        -1,
-        1
-      ]
-    },
-    {
       "rank": 6,
       "team": "Usma Saint-Ouen",
       "logo": "assets/clubs/2015-07-11-08c6ec99-bd15-4e7c-a838-00ade1772bef.webp",
-      "points": 17,
-      "played": 9,
+      "points": 18,
+      "played": 10,
       "won": 4,
       "drawn": 0,
-      "lost": 5,
-      "for": 197,
-      "against": 239,
-      "diff": -42,
+      "lost": 6,
+      "for": 220,
+      "against": 268,
+      "diff": -48,
       "form": [
         1,
         1,
-        1,
         -1,
-        1
+        1,
+        -1
       ]
     },
     {
