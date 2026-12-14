@@ -1,9 +1,26 @@
 {
   "competition": "U15 garçons 2 · Championnat Division 3",
-  "updated": "2026-12-13T21:13:58.966Z",
+  "updated": "2026-12-14T13:35:16.112Z",
   "table": [
     {
       "rank": 1,
+      "team": "Noisy-Le-Grand Handball",
+      "logo": "assets/clubs/2021-02-09-e7634555-ed5c-4d28-871e-3b3deaa64928.webp",
+      "points": 6,
+      "played": 2,
+      "won": 2,
+      "drawn": 0,
+      "lost": 0,
+      "for": 60,
+      "against": 28,
+      "diff": 32,
+      "form": [
+        1,
+        1
+      ]
+    },
+    {
+      "rank": 2,
       "team": "Lilas-Pre Handball",
       "logo": "assets/clubs/2026-10-22-e8cd16e2-979b-49a4-a0d2-3efe3b512975.webp",
       "points": 6,
@@ -20,7 +37,24 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "team": "Montreuil Handball 1B",
+      "logo": "assets/clubs/2021-11-26-c0c6a59c-1cfb-4f76-92a8-60b8d7089d81.webp",
+      "points": 4,
+      "played": 2,
+      "won": 1,
+      "drawn": 0,
+      "lost": 1,
+      "for": 48,
+      "against": 52,
+      "diff": -4,
+      "form": [
+        1,
+        -1
+      ]
+    },
+    {
+      "rank": 4,
       "team": "Etoile Sportive de Sevran",
       "logo": "assets/clubs/2015-07-24-1caf2a4f-6469-49b1-9f86-67d1346776bf.webp",
       "points": 4,
@@ -34,40 +68,6 @@
       "form": [
         -1,
         1
-      ]
-    },
-    {
-      "rank": 3,
-      "team": "Noisy-Le-Grand Handball",
-      "logo": "assets/clubs/2021-02-09-e7634555-ed5c-4d28-871e-3b3deaa64928.webp",
-      "points": 3,
-      "played": 1,
-      "won": 1,
-      "drawn": 0,
-      "lost": 0,
-      "for": 31,
-      "against": 15,
-      "diff": 16,
-      "form": [
-        1,
-        -1
-      ]
-    },
-    {
-      "rank": 4,
-      "team": "Montreuil Handball 1B",
-      "logo": "assets/clubs/2021-11-26-c0c6a59c-1cfb-4f76-92a8-60b8d7089d81.webp",
-      "points": 3,
-      "played": 1,
-      "won": 1,
-      "drawn": 0,
-      "lost": 0,
-      "for": 35,
-      "against": 23,
-      "diff": 12,
-      "form": [
-        1,
-        -1
       ]
     },
     {

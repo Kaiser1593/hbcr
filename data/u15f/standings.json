@@ -1,6 +1,6 @@
 {
   "competition": "U15 filles · Championnat Division 3",
-  "updated": "2026-12-13T21:13:51.358Z",
+  "updated": "2026-12-14T13:35:08.252Z",
   "table": [
     {
       "rank": 1,
@@ -22,6 +22,25 @@
     },
     {
       "rank": 2,
+      "team": "Romainville",
+      "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "points": 6,
+      "played": 2,
+      "won": 2,
+      "drawn": 0,
+      "lost": 0,
+      "for": 69,
+      "against": 16,
+      "diff": 53,
+      "form": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "rank": 3,
       "team": "Athletic Club de Bobigny",
       "logo": "assets/clubs/2021-02-09-4e38ac58-98c0-4bdf-964e-055ec7435159.webp",
       "points": 3,
@@ -33,30 +52,29 @@
       "against": 4,
       "diff": 42,
       "form": [
+        1,
         1
       ]
     },
     {
-      "rank": 3,
-      "team": "Romainville",
-      "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
-      "points": 3,
-      "played": 1,
-      "won": 1,
+      "rank": 4,
+      "team": "Handball Club du Bourget",
+      "logo": "assets/clubs/2026-10-22-37fbeca7-6a69-4e0d-b00b-6b21469a1f1d.webp",
+      "points": 2,
+      "played": 2,
+      "won": 0,
       "drawn": 0,
-      "lost": 0,
-      "for": 30,
-      "against": 9,
-      "diff": 21,
+      "lost": 2,
+      "for": 8,
+      "against": 70,
+      "diff": -62,
       "form": [
-        1,
-        1,
-        1,
+        -1,
         -1
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "team": "Villepinte Handball Club 1B",
       "logo": "assets/clubs/2026-07-16-daf470ab-c150-4c21-8135-e03ed9096337.webp",
       "points": 1,
@@ -74,7 +92,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "team": "Villemomble Handball",
       "logo": "assets/clubs/2023-08-30-af255a31-2107-41d0-b2f7-4718619043b5.webp",
       "points": 1,
@@ -85,23 +103,6 @@
       "for": 9,
       "against": 34,
       "diff": -25,
-      "form": [
-        -1,
-        -1
-      ]
-    },
-    {
-      "rank": 6,
-      "team": "Handball Club du Bourget",
-      "logo": "assets/clubs/2026-10-22-37fbeca7-6a69-4e0d-b00b-6b21469a1f1d.webp",
-      "points": 1,
-      "played": 1,
-      "won": 0,
-      "drawn": 0,
-      "lost": 1,
-      "for": 1,
-      "against": 31,
-      "diff": -30,
       "form": [
         -1,
         -1
@@ -120,6 +121,7 @@
       "against": 46,
       "diff": -42,
       "form": [
+        -1,
         -1
       ]
     }
