@@ -1,6 +1,6 @@
 {
   "competition": "U13 filles · Championnat Division 4",
-  "updated": "2026-12-15T11:56:11.320Z",
+  "updated": "2026-12-16T01:57:49.073Z",
   "table": [
     {
       "rank": 1,
@@ -21,23 +21,40 @@
     },
     {
       "rank": 2,
-      "team": "Romainville",
-      "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
-      "points": 3,
-      "played": 1,
+      "team": "Handball Club de Clichy-Sous-Bois",
+      "logo": "assets/clubs/2026-09-23-dff7bbe1-6c4b-49dd-8500-fd63c7220ce0.webp",
+      "points": 4,
+      "played": 2,
       "won": 1,
       "drawn": 0,
-      "lost": 0,
-      "for": 22,
-      "against": 4,
-      "diff": 18,
+      "lost": 1,
+      "for": 19,
+      "against": 31,
+      "diff": -12,
+      "form": [
+        -1,
+        1
+      ]
+    },
+    {
+      "rank": 3,
+      "team": "Romainville",
+      "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "points": 4,
+      "played": 2,
+      "won": 1,
+      "drawn": 0,
+      "lost": 1,
+      "for": 35,
+      "against": 18,
+      "diff": 17,
       "form": [
         1,
         -1
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "team": "Athletic Club de Bobigny 1C",
       "logo": "assets/clubs/2021-02-09-4e38ac58-98c0-4bdf-964e-055ec7435159.webp",
       "points": 1,
@@ -49,23 +66,6 @@
       "against": 12,
       "diff": -8,
       "form": [
-        -1
-      ]
-    },
-    {
-      "rank": 4,
-      "team": "Handball Club de Clichy-Sous-Bois",
-      "logo": "assets/clubs/2026-09-23-dff7bbe1-6c4b-49dd-8500-fd63c7220ce0.webp",
-      "points": 1,
-      "played": 1,
-      "won": 0,
-      "drawn": 0,
-      "lost": 1,
-      "for": 5,
-      "against": 18,
-      "diff": -13,
-      "form": [
-        -1,
         -1
       ]
     },
