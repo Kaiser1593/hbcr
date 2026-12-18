@@ -1,6 +1,6 @@
 {
   "competition": "U13 garçons 2 · Championnat Division 4",
-  "updated": "2026-12-17T12:30:28.721Z",
+  "updated": "2026-12-18T12:05:34.436Z",
   "table": [
     {
       "rank": 1,
@@ -50,7 +50,7 @@
       "diff": 8,
       "form": [
         -1,
-        -1
+        1
       ]
     },
     {
@@ -116,7 +116,7 @@
       "diff": -18,
       "form": [
         -1,
-        1
+        -1
       ]
     }
   ]

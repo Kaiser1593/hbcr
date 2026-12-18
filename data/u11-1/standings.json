@@ -1,6 +1,6 @@
 {
   "competition": "U11 mixte 1 · Championnat Division 1",
-  "updated": "2026-12-17T12:30:54.452Z",
+  "updated": "2026-12-18T12:05:59.959Z",
   "table": [
     {
       "rank": 1,
@@ -55,6 +55,23 @@
     },
     {
       "rank": 4,
+      "team": "Handball Club de Livry-Gargan",
+      "logo": "assets/clubs/2021-02-09-31643b37-e44b-4e16-8470-ab0375071c86.webp",
+      "points": 4,
+      "played": 2,
+      "won": 1,
+      "drawn": 0,
+      "lost": 1,
+      "for": 45,
+      "against": 27,
+      "diff": 18,
+      "form": [
+        -1,
+        1
+      ]
+    },
+    {
+      "rank": 5,
       "team": "Romainville",
       "logo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
       "points": 4,
@@ -71,7 +88,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "team": "Blanc-Mesnil Sport Handball",
       "logo": "assets/clubs/2021-02-09-97c24ac6-eac4-45d9-b162-38aa35f8e17c.webp",
       "points": 2,
@@ -88,7 +105,24 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
+      "team": "Villemomble Handball",
+      "logo": "assets/clubs/2023-08-30-af255a31-2107-41d0-b2f7-4718619043b5.webp",
+      "points": 2,
+      "played": 2,
+      "won": 0,
+      "drawn": 0,
+      "lost": 2,
+      "for": 29,
+      "against": 54,
+      "diff": -25,
+      "form": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "rank": 8,
       "team": "Tremblay-En-France Handball",
       "logo": "assets/clubs/2021-07-26-3f4be8be-e1f1-4361-aa5d-998a32526326.webp",
       "points": 2,
@@ -101,38 +135,6 @@
       "diff": -32,
       "form": [
         -1,
-        -1
-      ]
-    },
-    {
-      "rank": 7,
-      "team": "Handball Club de Livry-Gargan",
-      "logo": "assets/clubs/2021-02-09-31643b37-e44b-4e16-8470-ab0375071c86.webp",
-      "points": 1,
-      "played": 1,
-      "won": 0,
-      "drawn": 0,
-      "lost": 1,
-      "for": 15,
-      "against": 16,
-      "diff": -1,
-      "form": [
-        -1
-      ]
-    },
-    {
-      "rank": 8,
-      "team": "Villemomble Handball",
-      "logo": "assets/clubs/2023-08-30-af255a31-2107-41d0-b2f7-4718619043b5.webp",
-      "points": 1,
-      "played": 1,
-      "won": 0,
-      "drawn": 0,
-      "lost": 1,
-      "for": 18,
-      "against": 24,
-      "diff": -6,
-      "form": [
         -1
       ]
     }
