@@ -1,6 +1,6 @@
 {
   "club": "Romainville",
-  "updated": "2026-12-18T12:06:02.224Z",
+  "updated": "2026-12-21T12:39:53.872Z",
   "source": "ffhandball.fr",
   "matches": [
     {
@@ -30,6 +30,17 @@
         3,
         28
       ]
+    },
+    {
+      "id": "2799078",
+      "date": "2027-01-10T12:30:00",
+      "journee": 3,
+      "competition": "U11 mixte 2 · Championnat Division 4",
+      "home": "Aulnay Handball",
+      "away": "Romainville",
+      "homeLogo": "assets/clubs/2025-09-03-aeb9cabb-95a0-457e-92f4-92c63c5f4fab.webp",
+      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "score": null
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "club": "Romainville",
-  "updated": "2026-12-18T12:05:40.131Z",
+  "updated": "2026-12-21T12:39:34.226Z",
   "source": "ffhandball.fr",
   "matches": [
     {
@@ -30,6 +30,17 @@
         23,
         23
       ]
+    },
+    {
+      "id": "2796343",
+      "date": "2027-01-10T16:00:00",
+      "journee": 3,
+      "competition": "U18 garçons · Championnat Division 1",
+      "home": "Romainville",
+      "away": "Entente Bondy/Blanc Mesnil U18m",
+      "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "awayLogo": null,
+      "score": null
     }
   ]
 }

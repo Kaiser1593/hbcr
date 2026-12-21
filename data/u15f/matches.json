@@ -1,6 +1,6 @@
 {
   "club": "Romainville",
-  "updated": "2026-12-18T12:05:47.139Z",
+  "updated": "2026-12-21T12:39:41.439Z",
   "source": "ffhandball.fr",
   "matches": [
     {
@@ -30,6 +30,17 @@
         7,
         39
       ]
+    },
+    {
+      "id": "2798199",
+      "date": "2027-01-09T17:00:00",
+      "journee": 3,
+      "competition": "U15 filles · Championnat Division 3",
+      "home": "Romainville",
+      "away": "Villemomble Handball",
+      "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "awayLogo": "assets/clubs/2023-08-30-af255a31-2107-41d0-b2f7-4718619043b5.webp",
+      "score": null
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "club": "Romainville",
-  "updated": "2026-12-18T12:05:36.512Z",
+  "updated": "2026-12-21T12:39:30.803Z",
   "source": "ffhandball.fr",
   "matches": [
     {
@@ -142,6 +142,17 @@
         29,
         23
       ]
+    },
+    {
+      "id": "2685041",
+      "date": "2027-01-09T18:30:00",
+      "journee": 11,
+      "competition": "+16F 1ère Division Territoriale",
+      "home": "Lilas-Pre Handball",
+      "away": "Romainville",
+      "homeLogo": "assets/clubs/2026-10-22-e8cd16e2-979b-49a4-a0d2-3efe3b512975.webp",
+      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "score": null
     }
   ]
 }

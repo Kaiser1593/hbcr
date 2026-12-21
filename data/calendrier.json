@@ -1,4 +1,109 @@
 {
-  "updated": "2026-12-18T12:06:03.719Z",
-  "matches": []
+  "updated": "2026-12-21T12:39:55.209Z",
+  "matches": [
+    {
+      "collectif": "u13g-2",
+      "label": "U13G 2",
+      "date": "2027-01-09T14:00:00",
+      "competition": "U13 garçons 2 · Championnat Division 4",
+      "home": "Romainville",
+      "away": "Handball Club Neuilly-Sur-Marne",
+      "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "awayLogo": "assets/clubs/2021-02-09-66aad6b0-1f2a-4a23-a5f7-4459d75a4f89.webp"
+    },
+    {
+      "collectif": "u13g-1",
+      "label": "U13G 1",
+      "date": "2027-01-09T15:30:00",
+      "competition": "U13 garçons 1 · Championnat Division 1",
+      "home": "Romainville",
+      "away": "Tremblay-En-France Handball",
+      "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "awayLogo": "assets/clubs/2021-07-26-3f4be8be-e1f1-4361-aa5d-998a32526326.webp"
+    },
+    {
+      "collectif": "u15f",
+      "label": "U15F",
+      "date": "2027-01-09T17:00:00",
+      "competition": "U15 filles · Championnat Division 3",
+      "home": "Romainville",
+      "away": "Villemomble Handball",
+      "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "awayLogo": "assets/clubs/2023-08-30-af255a31-2107-41d0-b2f7-4718619043b5.webp"
+    },
+    {
+      "collectif": "sf1",
+      "label": "SF1",
+      "date": "2027-01-09T18:30:00",
+      "competition": "+16F 1ère Division Territoriale",
+      "home": "Lilas-Pre Handball",
+      "away": "Romainville",
+      "homeLogo": "assets/clubs/2026-10-22-e8cd16e2-979b-49a4-a0d2-3efe3b512975.webp",
+      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
+    },
+    {
+      "collectif": "sm1",
+      "label": "SM1",
+      "date": "2027-01-09T20:30:00",
+      "competition": "+16M 1ère Division Territoriale",
+      "home": "Club Municipal D'Aubervilliers 1B",
+      "away": "Romainville",
+      "homeLogo": "assets/clubs/2021-02-09-4b454dab-b1a7-4c8d-8733-0ef04878e2a9.webp",
+      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
+    },
+    {
+      "collectif": "u11-2",
+      "label": "U11 2",
+      "date": "2027-01-10T12:30:00",
+      "competition": "U11 mixte 2 · Championnat Division 4",
+      "home": "Aulnay Handball",
+      "away": "Romainville",
+      "homeLogo": "assets/clubs/2025-09-03-aeb9cabb-95a0-457e-92f4-92c63c5f4fab.webp",
+      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
+    },
+    {
+      "collectif": "u18f",
+      "label": "U18F",
+      "date": "2027-01-10T14:00:00",
+      "competition": "U18 filles · Phase de poules",
+      "home": "Entente Pantin/Noisy-Le-Sec",
+      "away": "Romainville",
+      "homeLogo": null,
+      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
+    },
+    {
+      "collectif": "u18g",
+      "label": "U18G",
+      "date": "2027-01-10T16:00:00",
+      "competition": "U18 garçons · Championnat Division 1",
+      "home": "Romainville",
+      "away": "Entente Bondy/Blanc Mesnil U18m",
+      "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "awayLogo": null
+    },
+    {
+      "collectif": "u11-1",
+      "label": "U11 1",
+      "date": "2027-01-10T23:00:00",
+      "tbc": true,
+      "weekendStart": "2027-01-09",
+      "competition": "U11 mixte 1 · Championnat Division 1",
+      "home": "Stade Olympique Rosny-Sous-Bois",
+      "away": "Romainville",
+      "homeLogo": "assets/clubs/2016-07-06-57c02f9c-720c-4a1d-b5f2-4167fadc9298.webp",
+      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
+    },
+    {
+      "collectif": "u15g-1",
+      "label": "U15G 1",
+      "date": "2027-01-10T23:00:00",
+      "tbc": true,
+      "weekendStart": "2027-01-09",
+      "competition": "U15 garçons 1 · Championnat Division 2",
+      "home": "Stade Olympique Rosny-Sous-Bois",
+      "away": "Romainville",
+      "homeLogo": "assets/clubs/2016-07-06-57c02f9c-720c-4a1d-b5f2-4167fadc9298.webp",
+      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
+    }
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "club": "Romainville",
-  "updated": "2026-12-18T12:05:21.177Z",
+  "updated": "2026-12-21T12:39:17.997Z",
   "source": "ffhandball.fr",
   "matches": [
     {
@@ -142,6 +142,17 @@
         32,
         30
       ]
+    },
+    {
+      "id": "2637986",
+      "date": "2027-01-09T20:30:00",
+      "journee": 11,
+      "competition": "+16M 1ère Division Territoriale",
+      "home": "Club Municipal D'Aubervilliers 1B",
+      "away": "Romainville",
+      "homeLogo": "assets/clubs/2021-02-09-4b454dab-b1a7-4c8d-8733-0ef04878e2a9.webp",
+      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "score": null
     }
   ]
 }

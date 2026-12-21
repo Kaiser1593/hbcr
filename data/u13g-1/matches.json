@@ -1,6 +1,6 @@
 {
   "club": "Romainville",
-  "updated": "2026-12-18T12:05:29.030Z",
+  "updated": "2026-12-21T12:39:23.636Z",
   "source": "ffhandball.fr",
   "matches": [
     {
@@ -30,6 +30,17 @@
         27,
         16
       ]
+    },
+    {
+      "id": "2798452",
+      "date": "2027-01-09T15:30:00",
+      "journee": 3,
+      "competition": "U13 garçons 1 · Championnat Division 1",
+      "home": "Romainville",
+      "away": "Tremblay-En-France Handball",
+      "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "awayLogo": "assets/clubs/2021-07-26-3f4be8be-e1f1-4361-aa5d-998a32526326.webp",
+      "score": null
     }
   ]
 }

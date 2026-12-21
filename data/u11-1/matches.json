@@ -1,6 +1,6 @@
 {
   "club": "Romainville",
-  "updated": "2026-12-18T12:05:58.259Z",
+  "updated": "2026-12-21T12:39:50.274Z",
   "source": "ffhandball.fr",
   "matches": [
     {
@@ -30,6 +30,19 @@
         12,
         34
       ]
+    },
+    {
+      "id": "2798909",
+      "date": "2027-01-10T23:00:00",
+      "tbc": true,
+      "weekendStart": "2027-01-09",
+      "journee": 3,
+      "competition": "U11 mixte 1 · Championnat Division 1",
+      "home": "Stade Olympique Rosny-Sous-Bois",
+      "away": "Romainville",
+      "homeLogo": "assets/clubs/2016-07-06-57c02f9c-720c-4a1d-b5f2-4167fadc9298.webp",
+      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "score": null
     }
   ]
 }
