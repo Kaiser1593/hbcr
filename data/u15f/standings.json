@@ -1,6 +1,6 @@
 {
   "competition": "U15 filles · Championnat Division 3",
-  "updated": "2026-12-22T13:35:35.257Z",
+  "updated": "2026-12-23T13:12:56.598Z",
   "table": [
     {
       "rank": 1,
@@ -103,10 +103,7 @@
       "for": 0,
       "against": 0,
       "diff": 0,
-      "form": [
-        1,
-        1
-      ]
+      "form": []
     },
     {
       "rank": 7,
@@ -120,10 +117,7 @@
       "for": 0,
       "against": 0,
       "diff": 0,
-      "form": [
-        -1,
-        -1
-      ]
+      "form": []
     }
   ]
 }
