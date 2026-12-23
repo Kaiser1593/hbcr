@@ -228,13 +228,56 @@ def analyse(events, side_us, roster):
                 susp[tm] += 1
     seven = sum(1 for e in events if e['kind'] == 'but7' and team_of(e['name']) == 'us')
     first = next((e for e in goals), None)
-    return {'half': half, 'r10': r10, 'final': final, 'best_us': best_us, 'best_them': best_them, 'changes': changes,
+    # score toutes les dix minutes, gardiens et buteurs des deux côtés, but qui fait basculer le match
+    marks = [(mn, at(mn * 60)) for mn in (10, 20, 30, 40, 50)]
+    saves_them, after_half = {}, {}
+    for e in events:
+        if e['kind'] == 'arret' and team_of(e['name']) == 'them':
+            saves_them[e['name']] = saves_them.get(e['name'], 0) + 1
+        if e['kind'] in ('but', 'but7') and e['t'] > 1800 and team_of(e['name']) == 'us':
+            after_half[norm(e['name'])] = after_half.get(norm(e['name']), 0) + 1
+    decisive = None
+    sign = (final[0] > final[1]) - (final[0] < final[1])
+    if sign:
+        for e in goals:
+            d = (e[side_us] - e[side_them]) * sign
+            if d > 0 and decisive is None:
+                decisive = e
+            elif d <= 0:
+                decisive = None
+    decisive = decisive and {'t': decisive['t'], 'name': decisive['name'], 'us': decisive[side_us], 'them': decisive[side_them]}
+    return {'marks': marks, 'saves_them': saves_them, 'after_half': after_half, 'decisive': decisive, 'half': half, 'r10': r10, 'final': final, 'best_us': best_us, 'best_them': best_them, 'changes': changes,
             'run_us': run_us, 'run_them': run_them, 'saves': saves, 'susp': susp, 'seven': seven,
             'first_goal': (team_of(first['name']), first['name']) if first else None,
             'led_half': half[0] > half[1], 'trailed_half': half[0] < half[1]}
 
 
 # ---------------------------------------------------------------- rédaction
+def lead_words(u, v, opp):
+    if u == v:
+        return f'les deux équipes sont à égalité, {u} partout'
+    if u > v:
+        return f"Romainville mène de {plural(u - v, 'but')}, {u} à {v}"
+    return f"{opp} mène de {plural(v - u, 'but')}, {v} à {u}"
+
+
+def segment(before, after, start, end, opp):
+    """Une tranche de dix minutes, à partir des scores (Romainville, adversaire) au début et à la fin."""
+    du, dv = after[0] - before[0], after[1] - before[1]
+    when = f'Entre la {start}e et la {end}e minute' if start else f'Dans les {end} premières minutes'
+    if du - dv >= 3:
+        what = f'Romainville prend le dessus avec {plural(du, "but")} contre {dv}'
+    elif dv - du >= 3:
+        what = f'{opp} prend le dessus avec {plural(dv, "but")} contre {du}'
+    elif du > dv:
+        what = f'Romainville fait un peu mieux, {du} à {dv}'
+    elif dv > du:
+        what = f'{opp} fait un peu mieux, {dv} à {du}'
+    else:
+        what = f'les deux équipes marquent autant, {plural(du, "but")} chacune'
+    return f'{when}, {what} : {lead_words(after[0], after[1], opp)}.'
+
+
 def write_text(ctx):
     us, them = ctx['us'], ctx['them']
     opp, S = ctx['opp'], ctx['short']
@@ -322,9 +365,12 @@ def write_text(ctx):
             extra = f" L'écart maximal de la période est de {plural(bu[1], 'but')} en faveur de Romainville, à la {minute(bu[0])} ({bu[2]}-{bu[3]})."
         elif bt[1] <= -3 and bt[0] <= 1800:
             extra = f" {S} compte jusqu'à {plural(-bt[1], 'but')} d'avance, à la {minute(bt[0])} ({bt[2]}-{bt[3]})."
-        p.append(('Première période', (first + ' ' + h + extra).strip()))
+        sc_at = dict(a['marks'])
+        p.append(('Première période', ' '.join(x for x in (
+            first.strip(), segment((0, 0), sc_at[10], 0, 10, S), segment(sc_at[10], sc_at[20], 10, 20, S),
+            segment(sc_at[20], sc_at[30], 20, 30, S), "C'est le score à la pause.") if x)))
 
-        s2 = []
+        s2 = [segment(sc_at[30], sc_at[40], 30, 40, S), segment(sc_at[40], sc_at[50], 40, 50, S)]
         if a['changes'] >= 2:
             s2.append(f"Le match change {a['changes']} fois de leader.")
         ru, rt = a['run_us'], a['run_them']
@@ -337,43 +383,88 @@ def write_text(ctx):
             s2.append(f"Mené de {plural(max_deficit, 'but')} à la {minute(bt[0])} ({bt[2]}-{bt[3]}), Romainville revient et reprend l'avantage.")
         r_us, r_them = a['r10']
         f_us, f_them = a['final']
-        s2.append(f"À dix minutes du terme, le score est de {r_us} à {r_them} ; les dix dernières minutes se terminent sur un {f_us - r_us}-{f_them - r_them} pour Romainville."
-                  if (r_us, r_them) != (f_us, f_them) else f"À dix minutes du terme, le score est de {r_us} à {r_them}.")
+        lu, lv = f_us - r_us, f_them - r_them
+        if lu > lv:
+            s2.append(f'Romainville remporte les dix dernières minutes, {lu} à {lv}.')
+        elif lv > lu:
+            s2.append(f'{S} remporte les dix dernières minutes, {lv} à {lu}.')
+        else:
+            s2.append(f'Les dix dernières minutes se jouent à égalité, {plural(lu, "but")} de chaque côté.')
         if close and abs(f_us - f_them) <= 2:
             s2.append('Il faut attendre les dernières secondes pour être fixé.' if abs(r_us - r_them) <= 1 else '')
         p.append(('Deuxième période', ' '.join(x for x in s2 if x)))
+        d = a['decisive']
+        if d:
+            nm = ctx['names'].get(norm(d['name']))
+            side = 'Romainville' if win else S
+            if nm:
+                p.append(('Le tournant', f"À la {minute(d['t'])}, {nm} marque le but qui donne l'avantage à {side} pour de bon "
+                          f"({d['us']}-{d['them']}). {side} ne sera plus rejoint jusqu'au coup de sifflet final."))
 
-    # chiffres du match
-    c = []
+    # buteurs
+    b = []
     top = ctx['scorers']
     if top:
         best = top[0]
-        c.append(f"{best[0]} est le meilleur marqueur de Romainville avec {plural(best[1], 'but')}"
-                 + (f", devant {top[1][0]} ({top[1][1]})" if len(top) > 1 and top[1][1] else '')
-                 + (f" et {top[2][0]} ({top[2][1]})" if len(top) > 2 and top[2][1] else '') + '.')
-    if ctx['opp_top']:
-        c.append(f"Côté {S}, {ctx['opp_top'][0]} termine meilleur buteur avec {plural(ctx['opp_top'][1], 'réalisation')}.")
+        txt_best = f"{best[0]} est le meilleur marqueur de Romainville avec {plural(best[1], 'but')}"
+        if a:
+            second = next((a['after_half'].get(k, 0) for k, v in ctx['names'].items() if v == best[0]), 0)
+            if second:
+                txt_best += f', dont {second} après la pause'
+        b.append(txt_best + '.')
+        if len(top) > 1:
+            rest = [f'{n} ({g})' for n, g in top[1:]]
+            joined = rest[0] if len(rest) == 1 else ', '.join(rest[:-1]) + ' et ' + rest[-1]
+            b.append(f'Ont aussi marqué : {joined}.')
+        b.append(f"Au total, {plural(len(top), 'joueur')} de Romainville trouvent le chemin des filets.")
+    others = ctx.get('opp_scorers') or []
+    if others:
+        names_o = [f"{n} ({g})" for n, g in others[:3]]
+        joined_o = names_o[0] if len(names_o) == 1 else ', '.join(names_o[:-1]) + ' et ' + names_o[-1]
+        b.append(f"Côté {S}, les meilleurs buteurs sont {joined_o}.")
+    if b:
+        p.append(('Les buteurs', ' '.join(b)))
+
+    # gardiens et discipline
+    c = []
     if a:
+        def keepers(saves):
+            out = [f"{ctx['names'].get(norm(k), k.title())} ({plural(v, 'arrêt')})"
+                   for k, v in sorted(saves.items(), key=lambda kv: -kv[1])]
+            return out[0] if len(out) == 1 else ', '.join(out[:-1]) + ' et ' + out[-1]
         if a['saves']:
-            k, v = max(a['saves'].items(), key=lambda kv: kv[1])
-            nm = ctx['names'].get(norm(k), k.title()) if ctx.get('names') else k.title()
-            c.append(f"Dans les buts, {nm} comptabilise {plural(v, 'arrêt')} sur la feuille de match.")
+            c.append(f"Dans les buts de Romainville : {keepers(a['saves'])}.")
+        if a['saves_them']:
+            c.append(f"En face : {keepers(a['saves_them'])}.")
         if a['seven']:
             c.append(f"Romainville transforme {plural(a['seven'], 'jet')} de 7 mètres.")
         su = a['susp']
         if su['us'] or su['them']:
             c.append(f"Côté sanctions, {plural(su['us'], 'exclusion')} de 2 minutes pour Romainville contre {su['them']} pour {S}.")
     if c:
-        p.append(('Les chiffres du match', ' '.join(c)))
+        p.append(('Gardiens et discipline', ' '.join(c)))
+
+    # la saison
+    se = ctx.get('season')
+    if se and se['played'] > 1:
+        t = (f"Sur ses {se['played']} premiers matchs de championnat, Romainville a marqué {se['avg_for']} buts "
+             f"et en a encaissé {se['avg_against']} en moyenne.")
+        if se['streak'] >= 2:
+            t += f" L'équipe reste sur {se['streak']} victoires de suite."
+        p.append(('La saison', t))
 
     # suite
     tail = []
     st = ctx.get('standing')
+    if not st and ctx.get('old_standing'):
+        tail.append(ctx['old_standing'])
     if st:
         tail.append(f"À l'issue de la {ordinal(j, True)} journée, Romainville occupe la {ordinal(st['rank'], True)} place du classement avec {plural(st['points'], 'point')}"
                     f" ({st['won']} victoires, {st['drawn']} nuls, {st['lost']} défaites).")
     nx = ctx.get('next')
-    if nx:
+    if ctx.get('old_next'):
+        tail.append(ctx['old_next'])
+    elif nx:
         d = dt.datetime.fromisoformat(nx['date'])
         h2 = d.strftime('%Hh%M').replace('h00', 'h')
         who = nx['away'] if nx['home'] == 'Romainville' else nx['home']
@@ -400,9 +491,10 @@ def article_html(ctx, txt, head, foot, fname):
     steps = ''
     a = ctx.get('an')
     if a:
-        hu, hv = a['half']
-        hl, hr = (hu, hv) if ctx['home'] else (hv, hu)
-        steps += f'<li><b>Mi-temps</b><span>{hl} – {hr}</span></li>\n              '
+        for mn, (hu, hv) in a['marks']:
+            hl, hr = (hu, hv) if ctx['home'] else (hv, hu)
+            label = 'Mi-temps' if mn == 30 else f'{mn}e minute'
+            steps += f'<li><b>{label}</b><span>{hl} – {hr}</span></li>' + chr(10) + ' ' * 14
     steps += f'<li><b>Score final</b><span>{home_n} – {away_n}</span></li>'
     hero_h1 = f'{esc(txt["title"][0])} <span>{esc(txt["title"][1])}</span>'
     desc = txt['lead'][:155].rstrip()
@@ -608,6 +700,25 @@ def main():
         if nxt:
             ctx['next'] = min(nxt, key=lambda x: x['date'])
 
+        ctx['opp_scorers'] = theirs
+        played = [x for x in matches if x.get('score') and x['date'] <= m['date']]
+        res = [(x['score'][0], x['score'][1]) if x['home'] == 'Romainville' else (x['score'][1], x['score'][0]) for x in played]
+        if res:
+            streak = 0
+            for u, v in reversed(res):
+                if u <= v:
+                    break
+                streak += 1
+            ctx['season'] = {'played': len(res), 'won': sum(u > v for u, v in res), 'drawn': sum(u == v for u, v in res),
+                             'lost': sum(u < v for u, v in res), 'streak': streak,
+                             'avg_for': round(sum(u for u, _ in res) / len(res)), 'avg_against': round(sum(v for _, v in res) / len(res))}
+        previous = state['articles'].get(m['id'])
+        if previous and (OUT_DIR / previous['file']).exists():
+            old_page = html.unescape((OUT_DIR / previous['file']).read_text(encoding='utf-8'))
+            found = re.search("(À l'issue de la [^<]*?défaites[)][.])", old_page)
+            ctx['old_standing'] = found.group(1) if found else None
+            found = re.search('(Prochain rendez-vous : [^<]*?[.])(?= |<)', old_page)
+            ctx['old_next'] = found.group(1) if found else None
         txt = write_text(ctx)
         names2 = ('Romainville', ctx['short']) if us_is_home else (ctx['short'], 'Romainville')
         ctx['h2'] = f"{names2[0]} – {names2[1]} : {sc[0]}-{sc[1]}"

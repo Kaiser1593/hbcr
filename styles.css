@@ -514,7 +514,7 @@ section{padding:96px 0}
 @media (max-width:820px){.nav__group{gap:22px}.header--split .nav a{font-size:1.15rem;letter-spacing:.07em}}
 
 /* Menu pleine largeur façon maquette : onglets aux extrémités, blason au centre */
-@media (min-width:1000px){
+@media (min-width:1180px){
   .header--split .header__inner{max-width:none;padding:0 38px}
   .header--split .nav{display:flex;justify-content:space-between;gap:0}
   .header--split .nav__group{gap:34px}
@@ -898,3 +898,37 @@ body.sidepanel-open{overflow:hidden}
 /* Photos des joueurs : plein cadre, tête en haut, sans le logo en filigrane par-dessus */
 .coach__photo img{object-position:50% 12%}
 .coach__photo:has(img)::after{display:none}
+
+/* Page Boutique : formulaire HelloAsso */
+.shop{padding:56px 0 80px}
+.shop__widget{max-width:900px;margin:0 auto;background:#fff;border-radius:18px;overflow:hidden}
+.shop__widget iframe{display:block;width:100%;height:750px;border:0}
+.shop__alt{text-align:center;margin-top:16px;color:var(--muted)}
+.shop__alt a{color:var(--gold);text-decoration:underline}
+
+/* Menu : écrans étroits avant le menu mobile, les onglets ne passent plus sous le blason */
+@media (min-width:821px) and (max-width:920px){
+  .header--split .header__inner{padding:0 14px}
+  .header--split .nav__group{gap:10px}
+  .header--split .nav a{font-size:.92rem;letter-spacing:.03em}
+  .header--split .brand img,.header--split.scrolled .brand img{height:104px}
+}
+/* Petits téléphones : rien ne dépasse dans les articles et les collectifs */
+.co-body{grid-template-columns:minmax(0,1fr)}
+.article__side,.article__text{min-width:0}
+@media (max-width:820px){.article__inner--result{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:400px){
+  .scoreboard{padding:18px 12px}
+  .scoreboard__row{gap:6px}
+  .scoreboard__team img{width:60px;height:60px}
+  .scoreboard__team span{font-size:.95rem;overflow-wrap:anywhere}
+  .scoreboard__score{font-size:2rem}
+  .article__text h2{overflow-wrap:anywhere}
+}
+@media (min-width:821px) and (max-width:860px){
+  .header--split .header__inner{padding:0 10px}
+  .header--split .nav__group{gap:8px}
+  .header--split .nav a{font-size:.86rem;letter-spacing:.01em}
+  .header--split .brand img,.header--split.scrolled .brand img{height:92px}
+}
+@media (min-width:821px) and (max-width:833px){.header--split .nav a{font-size:.8rem}.header--split .nav__group{gap:6px}}

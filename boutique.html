@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Boutique – HBC Romainville</title>
-  <meta name="description" content="La boutique officielle du HBC Romainville arrive bientôt.">
+  <meta name="description" content="La boutique du HBC Romainville : équipement enfant, commande et paiement via HelloAsso.">
   <link rel="icon" href="assets/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -45,21 +45,31 @@
   </header>
 
   <main>
-    <section class="soon">
+    <section class="page-hero page-hero--small">
       <div class="hero__bg"></div>
-      <div class="container soon__inner">
-        <img class="soon__logo" src="assets/logo.png" alt="HBC Romainville">
-        <span class="soon__badge">En construction</span>
-        <h1>La boutique <span>arrive bientôt</span></h1>
-        <p>La boutique officielle du HBC Romainville est en cours de préparation. Revenez très vite pour afficher les couleurs du club.</p>
-        <div class="hero__cta">
-          <a class="btn btn--gold" href="index.html">Retour à l'accueil</a>
-          <a class="btn btn--ghost" href="index.html#contact">Nous contacter</a>
-        </div>
+      <div class="container page-hero__inner">
+        <p class="eyebrow">Équipement enfant</p>
+        <h1>La <span>boutique</span></h1>
+        <p class="page-hero__lead">Maillots, short, chaussettes et ballon aux couleurs du HBC Romainville. La commande et le paiement sont gérés par HelloAsso.</p>
       </div>
     </section>
-  </main>
 
+    <section class="shop">
+      <div class="container">
+        <div class="shop__widget">
+          <iframe id="haWidget" title="Boutique du HBC Romainville sur HelloAsso" allow="payment 'self' https://paymenthub.helloassopay.com https://helloasso.com" allowtransparency="true" scrolling="auto" src="https://www.helloasso.com/associations/handball-club-romainville/boutiques/adhesion/widget"></iframe>
+        </div>
+        <p class="shop__alt">La boutique ne s'affiche pas ? <a href="https://www.helloasso.com/associations/handball-club-romainville/boutiques/adhesion" target="_blank" rel="noopener">Ouvrir sur HelloAsso</a></p>
+      </div>
+    </section>
+    <script>
+      /* HelloAsso envoie la hauteur de son formulaire : on ajuste le cadre pour éviter un double défilement. */
+      window.addEventListener('message', function (e) {
+        const w = document.getElementById('haWidget');
+        if (!w || e.source !== w.contentWindow || !e.data || !e.data.height) return;
+        w.style.height = e.data.height + 'px';
+      });
+    </script>
   </main>
 
   <footer class="footer">
@@ -82,8 +92,8 @@
       </div>
       <div class="footer__col">
         <h4>Suivez-nous</h4>
-        <a href="#">Instagram</a>
-        <a href="#">Facebook</a>
+        <a href="https://www.instagram.com/hbcromainville/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/profile.php?id=100063479937181" target="_blank" rel="noopener">Facebook</a>
       </div>
     </div>
     <div class="footer__bottom container">
