@@ -1,6 +1,6 @@
 {
   "club": "Romainville",
-  "updated": "2026-12-25T13:10:20.025Z",
+  "updated": "2026-12-28T13:57:38.420Z",
   "source": "ffhandball.fr",
   "matches": [
     {
@@ -31,6 +31,17 @@
         30,
         25
       ]
+    },
+    {
+      "id": "2798847",
+      "date": "2027-01-16T16:00:00",
+      "journee": 3,
+      "competition": "U15 garçons 2 · Championnat Division 3",
+      "home": "Romainville",
+      "away": "Entente Pantin/Noisy-Le-Sec (-15m1)",
+      "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "awayLogo": null,
+      "score": null
     }
   ]
 }

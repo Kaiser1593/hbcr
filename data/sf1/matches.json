@@ -1,6 +1,6 @@
 {
   "club": "Romainville",
-  "updated": "2026-12-25T13:10:04.000Z",
+  "updated": "2026-12-28T13:57:14.804Z",
   "source": "ffhandball.fr",
   "matches": [
     {
@@ -152,6 +152,17 @@
       "away": "Romainville",
       "homeLogo": "assets/clubs/2026-10-22-e8cd16e2-979b-49a4-a0d2-3efe3b512975.webp",
       "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "score": null
+    },
+    {
+      "id": "2685044",
+      "date": "2027-01-16T18:00:00",
+      "journee": 12,
+      "competition": "+16F 1ère Division Territoriale",
+      "home": "Romainville",
+      "away": "Athletic Club de Bobigny 1B",
+      "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "awayLogo": "assets/clubs/2021-02-09-4e38ac58-98c0-4bdf-964e-055ec7435159.webp",
       "score": null
     }
   ]

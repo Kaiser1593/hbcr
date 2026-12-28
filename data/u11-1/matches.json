@@ -1,6 +1,6 @@
 {
   "club": "Romainville",
-  "updated": "2026-12-25T13:10:23.681Z",
+  "updated": "2026-12-28T13:57:43.289Z",
   "source": "ffhandball.fr",
   "matches": [
     {
@@ -42,6 +42,17 @@
       "away": "Romainville",
       "homeLogo": "assets/clubs/2016-07-06-57c02f9c-720c-4a1d-b5f2-4167fadc9298.webp",
       "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "score": null
+    },
+    {
+      "id": "2798912",
+      "date": "2027-01-17T11:00:00",
+      "journee": 4,
+      "competition": "U11 mixte 1 · Championnat Division 1",
+      "home": "Romainville",
+      "away": "Tremblay-En-France Handball",
+      "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "awayLogo": "assets/clubs/2021-07-26-3f4be8be-e1f1-4361-aa5d-998a32526326.webp",
       "score": null
     }
   ]

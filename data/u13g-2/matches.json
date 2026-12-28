@@ -1,6 +1,6 @@
 {
   "club": "Romainville",
-  "updated": "2026-12-25T13:10:00.494Z",
+  "updated": "2026-12-28T13:57:09.435Z",
   "source": "ffhandball.fr",
   "matches": [
     {
@@ -40,6 +40,17 @@
       "away": "Handball Club Neuilly-Sur-Marne",
       "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
       "awayLogo": "assets/clubs/2021-02-09-66aad6b0-1f2a-4a23-a5f7-4459d75a4f89.webp",
+      "score": null
+    },
+    {
+      "id": "2798624",
+      "date": "2027-01-16T13:00:00",
+      "journee": 4,
+      "competition": "U13 garçons 2 · Championnat Division 4",
+      "home": "Saint-Denis Handball",
+      "away": "Romainville",
+      "homeLogo": "assets/clubs/2022-09-03-b49f9e57-a8ed-4c0a-bf8a-6839e1efe310.webp",
+      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
       "score": null
     }
   ]

@@ -1,6 +1,6 @@
 {
   "club": "Romainville",
-  "updated": "2026-12-25T13:10:11.013Z",
+  "updated": "2026-12-28T13:57:24.938Z",
   "source": "ffhandball.fr",
   "matches": [
     {
@@ -109,6 +109,17 @@
       "home": "Entente Pantin/Noisy-Le-Sec",
       "away": "Romainville",
       "homeLogo": null,
+      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "score": null
+    },
+    {
+      "id": "2741444",
+      "date": "2027-01-17T14:00:00",
+      "journee": 9,
+      "competition": "U18 filles · Phase de poules",
+      "home": "Athletic Club de Bobigny",
+      "away": "Romainville",
+      "homeLogo": "assets/clubs/2021-02-09-4e38ac58-98c0-4bdf-964e-055ec7435159.webp",
       "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
       "score": null
     }

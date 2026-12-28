@@ -1,6 +1,6 @@
 {
   "club": "Romainville",
-  "updated": "2026-12-25T13:10:27.171Z",
+  "updated": "2026-12-28T13:57:49.167Z",
   "source": "ffhandball.fr",
   "matches": [
     {
@@ -40,6 +40,17 @@
       "away": "Romainville",
       "homeLogo": "assets/clubs/2025-09-03-aeb9cabb-95a0-457e-92f4-92c63c5f4fab.webp",
       "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "score": null
+    },
+    {
+      "id": "2799082",
+      "date": "2027-01-17T12:30:00",
+      "journee": 4,
+      "competition": "U11 mixte 2 · Championnat Division 4",
+      "home": "Romainville",
+      "away": "Section Rainceenne de Handball",
+      "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "awayLogo": "assets/clubs/2021-02-09-e9c65205-48d9-4ee4-b542-292d90019f66.webp",
       "score": null
     }
   ]

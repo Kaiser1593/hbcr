@@ -1,6 +1,6 @@
 {
   "club": "Romainville",
-  "updated": "2026-12-25T13:10:07.627Z",
+  "updated": "2026-12-28T13:57:19.955Z",
   "source": "ffhandball.fr",
   "matches": [
     {
@@ -40,6 +40,17 @@
       "away": "Entente Bondy/Blanc Mesnil U18m",
       "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
       "awayLogo": null,
+      "score": null
+    },
+    {
+      "id": "2796347",
+      "date": "2027-01-16T16:30:00",
+      "journee": 4,
+      "competition": "U18 garçons · Championnat Division 1",
+      "home": "Club Municipal D'Aubervilliers",
+      "away": "Romainville",
+      "homeLogo": "assets/clubs/2021-02-09-4b454dab-b1a7-4c8d-8733-0ef04878e2a9.webp",
+      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
       "score": null
     }
   ]
