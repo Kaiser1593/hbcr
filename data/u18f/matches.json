@@ -1,6 +1,6 @@
 {
   "club": "Romainville",
-  "updated": "2026-12-30T13:45:39.064Z",
+  "updated": "2026-12-31T13:58:17.545Z",
   "source": "ffhandball.fr",
   "matches": [
     {
@@ -103,7 +103,7 @@
     },
     {
       "id": "2741443",
-      "date": "2027-01-10T14:00:00",
+      "date": "2027-01-09T14:00:00",
       "journee": 8,
       "competition": "U18 filles · Phase de poules",
       "home": "Entente Pantin/Noisy-Le-Sec",

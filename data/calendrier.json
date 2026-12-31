@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T13:46:04.196Z",
+  "updated": "2026-12-31T13:58:41.589Z",
   "matches": [
     {
       "collectif": "u13g-2",
@@ -10,6 +10,26 @@
       "away": "Handball Club Neuilly-Sur-Marne",
       "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
       "awayLogo": "assets/clubs/2021-02-09-66aad6b0-1f2a-4a23-a5f7-4459d75a4f89.webp"
+    },
+    {
+      "collectif": "u18f",
+      "label": "U18F",
+      "date": "2027-01-09T14:00:00",
+      "competition": "U18 filles · Phase de poules",
+      "home": "Entente Pantin/Noisy-Le-Sec",
+      "away": "Romainville",
+      "homeLogo": null,
+      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
+    },
+    {
+      "collectif": "u11-1",
+      "label": "U11 1",
+      "date": "2027-01-09T14:15:00",
+      "competition": "U11 mixte 1 · Championnat Division 1",
+      "home": "Stade Olympique Rosny-Sous-Bois",
+      "away": "Romainville",
+      "homeLogo": "assets/clubs/2016-07-06-57c02f9c-720c-4a1d-b5f2-4167fadc9298.webp",
+      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
     },
     {
       "collectif": "u13g-1",
@@ -30,6 +50,16 @@
       "away": "Villemomble Handball",
       "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
       "awayLogo": "assets/clubs/2023-08-30-af255a31-2107-41d0-b2f7-4718619043b5.webp"
+    },
+    {
+      "collectif": "u15g-1",
+      "label": "U15G 1",
+      "date": "2027-01-09T17:00:00",
+      "competition": "U15 garçons 1 · Championnat Division 2",
+      "home": "Stade Olympique Rosny-Sous-Bois",
+      "away": "Romainville",
+      "homeLogo": "assets/clubs/2016-07-06-57c02f9c-720c-4a1d-b5f2-4167fadc9298.webp",
+      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
     },
     {
       "collectif": "sf1",
@@ -62,16 +92,6 @@
       "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
     },
     {
-      "collectif": "u18f",
-      "label": "U18F",
-      "date": "2027-01-10T14:00:00",
-      "competition": "U18 filles · Phase de poules",
-      "home": "Entente Pantin/Noisy-Le-Sec",
-      "away": "Romainville",
-      "homeLogo": null,
-      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
-    },
-    {
       "collectif": "u18g",
       "label": "U18G",
       "date": "2027-01-10T16:00:00",
@@ -80,30 +100,6 @@
       "away": "Entente Bondy/Blanc Mesnil U18m",
       "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
       "awayLogo": null
-    },
-    {
-      "collectif": "u11-1",
-      "label": "U11 1",
-      "date": "2027-01-10T23:00:00",
-      "tbc": true,
-      "weekendStart": "2027-01-09",
-      "competition": "U11 mixte 1 · Championnat Division 1",
-      "home": "Stade Olympique Rosny-Sous-Bois",
-      "away": "Romainville",
-      "homeLogo": "assets/clubs/2016-07-06-57c02f9c-720c-4a1d-b5f2-4167fadc9298.webp",
-      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
-    },
-    {
-      "collectif": "u15g-1",
-      "label": "U15G 1",
-      "date": "2027-01-10T23:00:00",
-      "tbc": true,
-      "weekendStart": "2027-01-09",
-      "competition": "U15 garçons 1 · Championnat Division 2",
-      "home": "Stade Olympique Rosny-Sous-Bois",
-      "away": "Romainville",
-      "homeLogo": "assets/clubs/2016-07-06-57c02f9c-720c-4a1d-b5f2-4167fadc9298.webp",
-      "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
     },
     {
       "collectif": "u13g-2",

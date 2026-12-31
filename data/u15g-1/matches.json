@@ -1,6 +1,6 @@
 {
   "club": "Romainville",
-  "updated": "2026-12-30T13:45:48.843Z",
+  "updated": "2026-12-31T13:58:26.815Z",
   "source": "ffhandball.fr",
   "matches": [
     {
@@ -33,9 +33,7 @@
     },
     {
       "id": "2798794",
-      "date": "2027-01-10T23:00:00",
-      "tbc": true,
-      "weekendStart": "2027-01-09",
+      "date": "2027-01-09T17:00:00",
       "journee": 3,
       "competition": "U15 garçons 1 · Championnat Division 2",
       "home": "Stade Olympique Rosny-Sous-Bois",
