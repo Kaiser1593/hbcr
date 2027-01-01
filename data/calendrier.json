@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T13:58:41.589Z",
+  "updated": "2027-01-01T14:37:38.330Z",
   "matches": [
     {
       "collectif": "u13g-2",
@@ -142,16 +142,6 @@
       "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
     },
     {
-      "collectif": "sf1",
-      "label": "SF1",
-      "date": "2027-01-16T18:00:00",
-      "competition": "+16F 1ère Division Territoriale",
-      "home": "Romainville",
-      "away": "Athletic Club de Bobigny 1B",
-      "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
-      "awayLogo": "assets/clubs/2021-02-09-4e38ac58-98c0-4bdf-964e-055ec7435159.webp"
-    },
-    {
       "collectif": "sm1",
       "label": "SM1",
       "date": "2027-01-16T20:30:00",
@@ -202,6 +192,16 @@
       "away": "Romainville",
       "homeLogo": "assets/clubs/2021-02-09-4e38ac58-98c0-4bdf-964e-055ec7435159.webp",
       "awayLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp"
+    },
+    {
+      "collectif": "sf1",
+      "label": "SF1",
+      "date": "2027-01-19T20:30:00",
+      "competition": "+16F 1ère Division Territoriale",
+      "home": "Romainville",
+      "away": "Athletic Club de Bobigny 1B",
+      "homeLogo": "assets/clubs/2021-02-09-998285a4-b80f-4c40-87b0-0af2bc8396ac.webp",
+      "awayLogo": "assets/clubs/2021-02-09-4e38ac58-98c0-4bdf-964e-055ec7435159.webp"
     }
   ]
 }
